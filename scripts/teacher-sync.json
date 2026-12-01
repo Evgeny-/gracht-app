@@ -2,35 +2,28 @@
   "schemaVersion": 1,
   "documentId": "1wWqXpMZOCuDrDPBumpbZlD_yh81TdCStvmaoHaJQcPQ",
   "normalization": "nfc-whitespace-v1",
-  "sourceHash": "sha256:4b3777c8dbd01a8858305c3462627e5f64af3e8d8a80597698c6c6a1841550e9",
-  "paragraphCount": 724,
-  "reviewedOn": "2026-11-24",
+  "sourceHash": "sha256:72789a1ae70fd49ed9fb85c9672a26d4017e4d01effb4d8267cf117fe8fc6bb6",
+  "paragraphCount": 731,
+  "reviewedOn": "2026-12-01",
   "lastUpdate": {
     "lessonIds": [
-      "2026-11-24"
+      "2026-12-01"
     ],
     "itemIds": [
-      "recall-wennen-aan",
-      "recall-ik-snap-het",
-      "recall-luxeprobleem",
-      "recall-er-place-utrecht",
-      "recall-er-quantity-books",
-      "build-er-blij-mee",
-      "build-er-zin-in",
-      "build-er-dog-park",
-      "build-winter-travel",
-      "contrast-er-passive-no-work",
-      "contrast-passive-mistake",
-      "contrast-die-dat-objects",
-      "contrast-er-omit-bus",
-      "recall-radio-er-naar",
-      "recall-lawaai"
+      "recall-weet-niet-meer",
+      "recall-herinneren",
+      "recall-saai",
+      "recall-bank-couch",
+      "recall-efficient",
+      "contrast-wat-voor-waarvoor",
+      "contrast-al-sinds",
+      "build-bedtime-formal",
+      "build-wakeup-formal",
+      "build-not-plates-glasses"
     ],
     "skippedNotes": [
-      "Earlier lawaai gloss adds the without changing the existing answer.",
-      "Niets and niks reuse existing practice.",
-      "The pronoun table reuses earlier demonstrative exercises; new dat task applies the rule to recently learned nouns.",
-      "The er screenshot was fully transcribed; representative place, quantity and prepositional examples were selected."
+      "The duration example uses natural al wording; sinds is practised with a starting point without incorrectly excluding duration uses.",
+      "The source spelling Efficient is taught as efficiënt."
     ]
   }
 }

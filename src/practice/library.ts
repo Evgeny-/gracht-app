@@ -21,6 +21,7 @@ export const topics: PracticeTopic[] = [
 
 // Higher sortOrder means more recent material.
 export const lessons: PracticeLesson[] = [
+  { id: '2026-12-01', title: 'Remembering and daily routines', date: '2026-12-01', sortOrder: 1900, description: 'Remember useful replies and ask about everyday routines.' },
   { id: '2026-11-24', title: 'Getting used to er', date: '2026-11-24', sortOrder: 1800, description: 'Use er for places, amounts and everyday expressions.' },
   { id: '2026-11-23', title: 'Food and recommendations', date: '2026-11-23', sortOrder: 1700, description: 'Talk about food, recommend something and describe what you lost.' },
   { id: '2026-11-17', title: 'Requests and completed actions', date: '2026-11-17', sortOrder: 1600, description: 'Ask for help and talk about things you have done.' },
@@ -150,6 +151,7 @@ export const lessons: PracticeLesson[] = [
 ];
 
 const sourceLabels: Record<string, string> = {
+  '2026-12-01': '1 December · teacher’s notes',
   '2026-11-24': '24 November · teacher’s notes',
   '2026-11-23': '23 November · teacher’s notes',
   '2026-11-17': '17 November · teacher’s notes',
@@ -320,6 +322,197 @@ function verbPair(content: {
 }
 
 const importedPracticeItems: PracticeItem[] = [
+  item("recall", "Say it in Dutch", {
+    "id": "recall-weet-niet-meer",
+    "lessonId": "2026-12-01",
+    "topicIds": [
+        "conversation",
+        "daily-life"
+    ],
+    "title": "I do not know anymore.",
+    "prompt": "Say that you no longer know.",
+    "answer": "Ik weet het niet meer.",
+    "dutch": "Ik weet het niet meer.",
+    "english": "I do not know anymore.",
+    "explanation": "Niet meer means no longer or not anymore.",
+    "quote": "Ik weet het niet meer = I don’t know (anymore)",
+    "adapted": true
+}),
+  item("recall", "Say it in Dutch", {
+    "id": "recall-herinneren",
+    "lessonId": "2026-12-01",
+    "topicIds": [
+        "conversation",
+        "daily-life"
+    ],
+    "title": "I cannot remember it anymore.",
+    "prompt": "Say that you can no longer remember it.",
+    "answer": "Ik kan het me niet meer herinneren.",
+    "dutch": "Ik kan het me niet meer herinneren.",
+    "english": "I cannot remember it anymore.",
+    "explanation": "Use zich herinneren: with ik, use me. Herinneren comes at the end after kan.",
+    "quote": "Ik kan het me niet meer herinneren = I can’t remember anymore",
+    "adapted": true
+}),
+  item("recall", "Say it in Dutch", {
+    "id": "recall-saai",
+    "lessonId": "2026-12-01",
+    "topicIds": [
+        "conversation",
+        "daily-life"
+    ],
+    "title": "Boring",
+    "prompt": "Say “The film is boring”.",
+    "answer": "De film is saai.",
+    "dutch": "De film is saai.",
+    "english": "Boring",
+    "explanation": "Saai describes something boring. To say you feel bored, use ik verveel me.",
+    "quote": "Saai = boring",
+    "adapted": true
+}),
+  item("recall", "Say it in Dutch", {
+    "id": "recall-bank-couch",
+    "lessonId": "2026-12-01",
+    "topicIds": [
+        "conversation",
+        "daily-life"
+    ],
+    "title": "The couch",
+    "prompt": "Say “the couch”, then say you are sitting on it.",
+    "answer": "de bank / Ik zit op de bank.",
+    "dutch": "de bank / Ik zit op de bank.",
+    "english": "The couch",
+    "explanation": "For a couch or sofa, use de bank. Op de bank means on the couch.",
+    "quote": "De bank = the couch",
+    "adapted": true
+}),
+  item("recall", "Say it in Dutch", {
+    "id": "recall-efficient",
+    "lessonId": "2026-12-01",
+    "topicIds": [
+        "conversation",
+        "daily-life"
+    ],
+    "title": "Efficient",
+    "prompt": "Say “That is efficient”.",
+    "answer": "Dat is efficiënt.",
+    "dutch": "Dat is efficiënt.",
+    "english": "Efficient",
+    "explanation": "Spell efficiënt with ë. It means achieving something without wasting time or resources.",
+    "quote": "Efficient = efficient",
+    "adapted": true
+}),
+  item("contrast", "Know the difference", {
+    "id": "contrast-wat-voor-waarvoor",
+    "lessonId": "2026-12-01",
+    "topicIds": [
+        "word-choice",
+        "conversation"
+    ],
+    "title": "What kind or what for?",
+    "prompt": "Ask “What kind of book is that?” and “What do you use that for?”.",
+    "answer": "Wat voor boek is dat? / Waarvoor gebruik je dat?",
+    "dutch": "Wat voor boek is dat? / Waarvoor gebruik je dat?",
+    "english": "What kind or what for?",
+    "explanation": "Wat voor asks about a type. Waarvoor asks about a purpose.",
+    "quote": "Wat voor …. = What kind of …",
+    "adapted": true
+}),
+  item("contrast", "Know the difference", {
+    "id": "contrast-al-sinds",
+    "lessonId": "2026-12-01",
+    "topicIds": [
+        "word-choice",
+        "word-order"
+    ],
+    "title": "For twelve years or since Monday",
+    "prompt": "Say “I have lived here for twelve years” with al, and “I have lived here since Monday” with sinds.",
+    "answer": "Ik woon hier al twaalf jaar. / Ik woon hier sinds maandag.",
+    "dutch": "Ik woon hier al twaalf jaar. / Ik woon hier sinds maandag.",
+    "english": "For twelve years or since Monday",
+    "explanation": "Al with a duration is natural for how long something has continued. Sinds can introduce a starting point, such as maandag; it can also occur with a duration.",
+    "quote": "Ik woon al 12 jaar hier",
+    "adapted": true
+}),
+  item("build", "Build a phrase", {
+    "id": "build-bedtime-formal",
+    "lessonId": "2026-12-01",
+    "topicIds": [
+        "conversation",
+        "word-order"
+    ],
+    "title": "What time do you usually go to bed?",
+    "prompt": "What time do you usually go to bed?",
+    "answer": "Hoe laat gaat u meestal naar bed?",
+    "dutch": "Hoe laat gaat u meestal naar bed?",
+    "english": "What time do you usually go to bed?",
+    "explanation": "Use gaat with the formal u. Meestal means usually.",
+    "quote": "Hoe laat gaat u meestal naar bed en hoe laat staat u op?",
+    "adapted": true,
+    "tokens": [
+        "Hoe laat",
+        "gaat",
+        "u",
+        "meestal",
+        "naar bed"
+    ],
+    "acceptedAnswers": [
+        "Hoe laat gaat u meestal naar bed?"
+    ]
+}),
+  item("build", "Build a phrase", {
+    "id": "build-wakeup-formal",
+    "lessonId": "2026-12-01",
+    "topicIds": [
+        "conversation",
+        "word-order"
+    ],
+    "title": "What time do you get up?",
+    "prompt": "What time do you get up?",
+    "answer": "Hoe laat staat u op?",
+    "dutch": "Hoe laat staat u op?",
+    "english": "What time do you get up?",
+    "explanation": "Opstaan separates in this question: staat … op. With u, keep the t.",
+    "quote": "Hoe laat gaat u meestal naar bed en hoe laat staat u op?",
+    "adapted": true,
+    "tokens": [
+        "Hoe laat",
+        "staat",
+        "u",
+        "op"
+    ],
+    "acceptedAnswers": [
+        "Hoe laat staat u op?"
+    ]
+}),
+  item("build", "Build a phrase", {
+    "id": "build-not-plates-glasses",
+    "lessonId": "2026-12-01",
+    "topicIds": [
+        "conversation",
+        "word-order"
+    ],
+    "title": "Not for plates or glasses.",
+    "prompt": "Not for plates or glasses.",
+    "answer": "Niet voor borden of glazen.",
+    "dutch": "Niet voor borden of glazen.",
+    "english": "Not for plates or glasses.",
+    "explanation": "The plurals are borden and glazen. Of means or.",
+    "quote": "Niet voor borden of glazen = not for plates or glasses",
+    "adapted": true,
+    "tokens": [
+        "Niet",
+        "voor",
+        "borden",
+        "of",
+        "glazen"
+    ],
+    "acceptedAnswers": [
+        "Niet voor borden of glazen.",
+        "Niet voor glazen of borden."
+    ]
+}),
+
   item("recall", "Say it in Dutch", {
     "id": "recall-wennen-aan",
     "lessonId": "2026-11-24",
