@@ -2,28 +2,39 @@
   "schemaVersion": 1,
   "documentId": "1wWqXpMZOCuDrDPBumpbZlD_yh81TdCStvmaoHaJQcPQ",
   "normalization": "nfc-whitespace-v1",
-  "sourceHash": "sha256:72789a1ae70fd49ed9fb85c9672a26d4017e4d01effb4d8267cf117fe8fc6bb6",
-  "paragraphCount": 731,
-  "reviewedOn": "2026-12-01",
+  "sourceHash": "sha256:1c64fe2f047fefce3390ac2eb08a708b14615f2bdc03d06bc86d0699b38ea4b8",
+  "paragraphCount": 759,
+  "reviewedOn": "2026-12-08",
   "lastUpdate": {
     "lessonIds": [
-      "2026-12-01"
+      "2026-12-07",
+      "2026-12-08"
     ],
     "itemIds": [
-      "recall-weet-niet-meer",
-      "recall-herinneren",
-      "recall-saai",
-      "recall-bank-couch",
-      "recall-efficient",
-      "contrast-wat-voor-waarvoor",
-      "contrast-al-sinds",
-      "build-bedtime-formal",
-      "build-wakeup-formal",
-      "build-not-plates-glasses"
+      "recall-feestdagen",
+      "recall-oud-nieuw",
+      "recall-notities",
+      "contrast-uw-jouw",
+      "contrast-haar-zijn",
+      "contrast-jullie-hun",
+      "recall-sfeer",
+      "recall-ervaring",
+      "recall-uiteindelijk",
+      "recall-waard",
+      "recall-schaal-tien",
+      "recall-prijs-kwaliteit",
+      "contrast-chic-chique",
+      "contrast-jaar-jaren",
+      "build-tell-wife-yesterday",
+      "build-waiting-two-hours",
+      "build-cant-stand-blood"
     ],
     "skippedNotes": [
-      "The duration example uses natural al wording; sinds is practised with a starting point without incorrectly excluding duration uses.",
-      "The source spelling Efficient is taught as efficiënt."
+      "Existing ons/onze and hun practice is retained alongside new possessive contrasts.",
+      "The ambiguous wife sentence is practised using the clear mijn vrouw en ik version.",
+      "The isolated two-years fragment is represented by a contextual jaar/jaren contrast.",
+      "The long hypothetical food-rating question is represented by the scale phrase and existing wat voor questions.",
+      "Door is an isolated gloss without context and adds no reliable new task."
     ]
   }
 }

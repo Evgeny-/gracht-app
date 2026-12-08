@@ -21,6 +21,8 @@ export const topics: PracticeTopic[] = [
 
 // Higher sortOrder means more recent material.
 export const lessons: PracticeLesson[] = [
+  { id: '2026-12-08', title: 'Experiences and value', date: '2026-12-08', sortOrder: 2100, description: 'Describe an experience and talk about time and value.' },
+  { id: '2026-12-07', title: 'Holidays and possessives', date: '2026-12-07', sortOrder: 2000, description: 'Talk about holidays and choose possessive words.' },
   { id: '2026-12-01', title: 'Remembering and daily routines', date: '2026-12-01', sortOrder: 1900, description: 'Remember useful replies and ask about everyday routines.' },
   { id: '2026-11-24', title: 'Getting used to er', date: '2026-11-24', sortOrder: 1800, description: 'Use er for places, amounts and everyday expressions.' },
   { id: '2026-11-23', title: 'Food and recommendations', date: '2026-11-23', sortOrder: 1700, description: 'Talk about food, recommend something and describe what you lost.' },
@@ -151,6 +153,8 @@ export const lessons: PracticeLesson[] = [
 ];
 
 const sourceLabels: Record<string, string> = {
+  '2026-12-08': '8 December · teacher’s notes',
+  '2026-12-07': '7 December · teacher’s notes',
   '2026-12-01': '1 December · teacher’s notes',
   '2026-11-24': '24 November · teacher’s notes',
   '2026-11-23': '23 November · teacher’s notes',
@@ -322,6 +326,303 @@ function verbPair(content: {
 }
 
 const importedPracticeItems: PracticeItem[] = [
+  item("recall", "Say it in Dutch", {
+    "id": "recall-feestdagen",
+    "lessonId": "2026-12-07",
+    "topicIds": [
+        "conversation"
+    ],
+    "title": "The holidays",
+    "prompt": "Say this in Dutch.",
+    "answer": "de feestdagen",
+    "dutch": "de feestdagen",
+    "english": "The holidays",
+    "explanation": "Feestdagen are holidays or festive days, such as Christmas and New Year.",
+    "quote": "De feestdagen = the holidays",
+    "adapted": true
+}),
+  item("recall", "Say it in Dutch", {
+    "id": "recall-oud-nieuw",
+    "lessonId": "2026-12-07",
+    "topicIds": [
+        "conversation"
+    ],
+    "title": "New Year celebrations",
+    "prompt": "Say this in Dutch.",
+    "answer": "Oud en Nieuw",
+    "dutch": "Oud en Nieuw",
+    "english": "New Year celebrations",
+    "explanation": "Oud en Nieuw refers to the celebration around the turn of the year.",
+    "quote": "Oud & Nieuw = New Year's Eve / Day",
+    "adapted": true
+}),
+  item("recall", "Say it in Dutch", {
+    "id": "recall-notities",
+    "lessonId": "2026-12-07",
+    "topicIds": [
+        "conversation"
+    ],
+    "title": "The notes",
+    "prompt": "Say this in Dutch.",
+    "answer": "de notities / de aantekeningen",
+    "dutch": "de notities / de aantekeningen",
+    "english": "The notes",
+    "explanation": "One note is de notitie or de aantekening. Both plurals take de.",
+    "quote": "De notitie(s) / de aantekening(en) = the note(s)",
+    "adapted": true
+}),
+  item("contrast", "Know the difference", {
+    "id": "contrast-uw-jouw",
+    "lessonId": "2026-12-07",
+    "topicIds": [
+        "pronouns-articles"
+    ],
+    "title": "Formal or informal your",
+    "prompt": "Address one person: say “your notes” formally and informally.",
+    "answer": "uw aantekeningen / jouw aantekeningen",
+    "dutch": "uw aantekeningen / jouw aantekeningen",
+    "english": "Formal or informal your",
+    "explanation": "Uw addresses someone formally; jouw or je is informal singular.",
+    "quote": "U - uw",
+    "adapted": true
+}),
+  item("contrast", "Know the difference", {
+    "id": "contrast-haar-zijn",
+    "lessonId": "2026-12-07",
+    "topicIds": [
+        "pronouns-articles"
+    ],
+    "title": "Her or his",
+    "prompt": "Say “her book” and “his book”.",
+    "answer": "haar boek / zijn boek",
+    "dutch": "haar boek / zijn boek",
+    "english": "Her or his",
+    "explanation": "Haar refers to a female owner, zijn to a male owner. The article of boek does not change these possessives.",
+    "quote": "Zij / ze - Haar",
+    "adapted": true
+}),
+  item("contrast", "Know the difference", {
+    "id": "contrast-jullie-hun",
+    "lessonId": "2026-12-07",
+    "topicIds": [
+        "pronouns-articles"
+    ],
+    "title": "Your group or their group",
+    "prompt": "Say “your notes” when speaking to a group, then “their notes”.",
+    "answer": "jullie aantekeningen / hun aantekeningen",
+    "dutch": "jullie aantekeningen / hun aantekeningen",
+    "english": "Your group or their group",
+    "explanation": "Jullie is your for multiple people you address. Hun means their.",
+    "quote": "Jullie - jullie",
+    "adapted": true
+}),
+  item("recall", "Say it in Dutch", {
+    "id": "recall-sfeer",
+    "lessonId": "2026-12-08",
+    "topicIds": [
+        "conversation",
+        "preferences"
+    ],
+    "title": "The atmosphere",
+    "prompt": "Say that the atmosphere was pleasant.",
+    "answer": "De sfeer was prettig.",
+    "dutch": "De sfeer was prettig.",
+    "english": "The atmosphere",
+    "explanation": "De sfeer is the atmosphere or ambiance of a place.",
+    "quote": "De sfeer = the ambiance",
+    "adapted": true
+}),
+  item("recall", "Say it in Dutch", {
+    "id": "recall-ervaring",
+    "lessonId": "2026-12-08",
+    "topicIds": [
+        "conversation",
+        "preferences"
+    ],
+    "title": "The experience",
+    "prompt": "Say “It was a good experience”.",
+    "answer": "Het was een goede ervaring.",
+    "dutch": "Het was een goede ervaring.",
+    "english": "The experience",
+    "explanation": "Ervaring can mean an individual experience or accumulated experience.",
+    "quote": "De ervaring = the experience",
+    "adapted": true
+}),
+  item("recall", "Say it in Dutch", {
+    "id": "recall-uiteindelijk",
+    "lessonId": "2026-12-08",
+    "topicIds": [
+        "conversation",
+        "preferences"
+    ],
+    "title": "Eventually",
+    "prompt": "Say “Eventually we went home”.",
+    "answer": "Uiteindelijk gingen we naar huis.",
+    "dutch": "Uiteindelijk gingen we naar huis.",
+    "english": "Eventually",
+    "explanation": "Uiteindelijk means eventually or in the end. With it first, gingen comes before we.",
+    "quote": "Uiteindelijk = eventually",
+    "adapted": true
+}),
+  item("recall", "Say it in Dutch", {
+    "id": "recall-waard",
+    "lessonId": "2026-12-08",
+    "topicIds": [
+        "conversation",
+        "preferences"
+    ],
+    "title": "It is worth it.",
+    "prompt": "Say that something is worth it.",
+    "answer": "Het is het waard.",
+    "dutch": "Het is het waard.",
+    "english": "It is worth it.",
+    "explanation": "In het is het waard, the second het refers to the effort, cost or time involved.",
+    "quote": "Het is het waard = it’s worth it",
+    "adapted": true
+}),
+  item("recall", "Say it in Dutch", {
+    "id": "recall-schaal-tien",
+    "lessonId": "2026-12-08",
+    "topicIds": [
+        "conversation",
+        "preferences"
+    ],
+    "title": "On a scale from one to ten",
+    "prompt": "Say “on a scale from one to ten”, including ten.",
+    "answer": "Op een schaal van één tot en met tien.",
+    "dutch": "Op een schaal van één tot en met tien.",
+    "english": "On a scale from one to ten",
+    "explanation": "Tot en met explicitly includes the endpoint.",
+    "quote": "Op een schaal van 1 tot en met 10.",
+    "adapted": true
+}),
+  item("recall", "Translate into English", {
+    "id": "recall-prijs-kwaliteit",
+    "lessonId": "2026-12-08",
+    "topicIds": [
+        "preferences"
+    ],
+    "title": "Wat vond je van de prijs-kwaliteitverhouding?",
+    "prompt": "Translate into English.",
+    "answer": "What did you think of the value for money?",
+    "dutch": "Wat vond je van de prijs-kwaliteitverhouding?",
+    "english": "Wat vond je van de prijs-kwaliteitverhouding?",
+    "explanation": "Prijs-kwaliteitverhouding compares the price with the quality you receive.",
+    "quote": "Wat vond je van de prijs-kwaliteitverhouding?",
+    "adapted": true,
+    "label": "Dutch → English",
+    "promptLanguage": "nl",
+    "answerLanguage": "en"
+}),
+  item("contrast", "Know the difference", {
+    "id": "contrast-chic-chique",
+    "lessonId": "2026-12-08",
+    "topicIds": [
+        "word-choice"
+    ],
+    "title": "Chic or chique",
+    "prompt": "Say “The restaurant is fancy” and “a fancy restaurant”.",
+    "answer": "Het restaurant is chic. / een chic restaurant",
+    "dutch": "Het restaurant is chic. / een chic restaurant",
+    "english": "Chic or chique",
+    "explanation": "Chic is the base form. Before a de-word, use chique: een chique sfeer. Een chic restaurant has no ending because restaurant is a het-word.",
+    "quote": "Chique = fancy",
+    "adapted": true
+}),
+  item("contrast", "Know the difference", {
+    "id": "contrast-jaar-jaren",
+    "lessonId": "2026-12-08",
+    "topicIds": [
+        "word-choice"
+    ],
+    "title": "Two years",
+    "prompt": "Say “We have been married for two years” and “They were two crazy years”.",
+    "answer": "We zijn twee jaar getrouwd. / Het waren twee gekke jaren.",
+    "dutch": "We zijn twee jaar getrouwd. / Het waren twee gekke jaren.",
+    "english": "Two years",
+    "explanation": "Use jaar after twee for a plain duration. With the adjective gekke before it, use jaren.",
+    "quote": "Het waren twee gekke jaren.",
+    "adapted": true
+}),
+  item("build", "Build a phrase", {
+    "id": "build-tell-wife-yesterday",
+    "lessonId": "2026-12-08",
+    "topicIds": [
+        "word-order",
+        "conversation"
+    ],
+    "title": "I can tell you what my wife and I did yesterday.",
+    "prompt": "I can tell you what my wife and I did yesterday.",
+    "answer": "Ik kan je vertellen wat mijn vrouw en ik gisteren hebben gedaan.",
+    "dutch": "Ik kan je vertellen wat mijn vrouw en ik gisteren hebben gedaan.",
+    "english": "I can tell you what my wife and I did yesterday.",
+    "explanation": "Mijn vrouw en ik clearly names the two people who did the activity. Hebben gedaan ends the wat clause.",
+    "quote": "Ik kan je vertellen wat mijn vrouw en ik gisteren hebben gedaan.",
+    "adapted": true,
+    "tokens": [
+        "Ik kan je vertellen",
+        "wat",
+        "mijn vrouw en ik",
+        "gisteren",
+        "hebben gedaan"
+    ],
+    "acceptedAnswers": [
+        "Ik kan je vertellen wat mijn vrouw en ik gisteren hebben gedaan."
+    ]
+}),
+  item("build", "Build a phrase", {
+    "id": "build-waiting-two-hours",
+    "lessonId": "2026-12-08",
+    "topicIds": [
+        "word-order",
+        "conversation"
+    ],
+    "title": "We have been waiting for the train for two hours.",
+    "prompt": "We have been waiting for the train for two hours.",
+    "answer": "We wachten al twee uur op de trein.",
+    "dutch": "We wachten al twee uur op de trein.",
+    "english": "We have been waiting for the train for two hours.",
+    "explanation": "Dutch uses the present tense with al for an action that started earlier and still continues. Uur stays singular after twee.",
+    "quote": "We wachten al 2 uur op de trein.",
+    "adapted": true,
+    "tokens": [
+        "We",
+        "wachten",
+        "al twee uur",
+        "op de trein"
+    ],
+    "acceptedAnswers": [
+        "We wachten al twee uur op de trein.",
+        "Al twee uur wachten we op de trein."
+    ]
+}),
+  item("build", "Build a phrase", {
+    "id": "build-cant-stand-blood",
+    "lessonId": "2026-12-08",
+    "topicIds": [
+        "word-order",
+        "conversation"
+    ],
+    "title": "Can you not stand wounds and blood?",
+    "prompt": "Can you not stand wounds and blood?",
+    "answer": "Kun je niet tegen wonden en bloed?",
+    "dutch": "Kun je niet tegen wonden en bloed?",
+    "english": "Can you not stand wounds and blood?",
+    "explanation": "Niet tegen iets kunnen means not being able to stand or tolerate something.",
+    "quote": "Kun je niet tegen wonden en bloed?",
+    "adapted": true,
+    "tokens": [
+        "Kun",
+        "je",
+        "niet",
+        "tegen",
+        "wonden en bloed"
+    ],
+    "acceptedAnswers": [
+        "Kun je niet tegen wonden en bloed?"
+    ]
+}),
+
   item("recall", "Say it in Dutch", {
     "id": "recall-weet-niet-meer",
     "lessonId": "2026-12-01",
