@@ -21,6 +21,7 @@ export const topics: PracticeTopic[] = [
 
 // Higher sortOrder means more recent material.
 export const lessons: PracticeLesson[] = [
+  { id: '2026-12-14', title: 'Plans, proposals and the past', date: '2026-12-14', sortOrder: 2200, description: 'Talk about an engagement, distinguish useful expressions and describe past actions.' },
   { id: '2026-12-08', title: 'Experiences and value', date: '2026-12-08', sortOrder: 2100, description: 'Describe an experience and talk about time and value.' },
   { id: '2026-12-07', title: 'Holidays and possessives', date: '2026-12-07', sortOrder: 2000, description: 'Talk about holidays and choose possessive words.' },
   { id: '2026-12-01', title: 'Remembering and daily routines', date: '2026-12-01', sortOrder: 1900, description: 'Remember useful replies and ask about everyday routines.' },
@@ -153,6 +154,7 @@ export const lessons: PracticeLesson[] = [
 ];
 
 const sourceLabels: Record<string, string> = {
+  '2026-12-14': '14 December · teacher’s notes',
   '2026-12-08': '8 December · teacher’s notes',
   '2026-12-07': '7 December · teacher’s notes',
   '2026-12-01': '1 December · teacher’s notes',
@@ -326,6 +328,355 @@ function verbPair(content: {
 }
 
 const importedPracticeItems: PracticeItem[] = [
+  item("recall", "Say it in Dutch", {
+    "id": "recall-dierentuin",
+    "lessonId": "2026-12-14",
+    "topicIds": [
+        "daily-life",
+        "pronouns-articles"
+    ],
+    "title": "The zoo",
+    "prompt": "Say this in Dutch, including the article.",
+    "answer": "de dierentuin",
+    "dutch": "de dierentuin",
+    "english": "The zoo",
+    "explanation": "Dierentuin takes de. Literally, it combines dieren (animals) and tuin (garden).",
+    "quote": "De dierentuin = the zoo",
+    "adapted": true,
+    "promptLanguage": "en",
+    "answerLanguage": "nl"
+}),
+  item("recall", "Say it in English", {
+    "id": "recall-verlovingsfeest",
+    "lessonId": "2026-12-14",
+    "topicIds": [
+        "plans",
+        "pronouns-articles"
+    ],
+    "title": "Het verlovingsfeest",
+    "prompt": "What kind of party is this?",
+    "answer": "The engagement party",
+    "dutch": "het verlovingsfeest",
+    "english": "The engagement party",
+    "explanation": "Verloving means engagement. Het feest gives the compound its article: het verlovingsfeest.",
+    "quote": "Het verlovingsfeest = the engagements party",
+    "adapted": true,
+    "promptLanguage": "nl",
+    "answerLanguage": "en",
+    "label": "Say it in English"
+}),
+  item("recall", "Say it in Dutch", {
+    "id": "recall-verloofd",
+    "lessonId": "2026-12-14",
+    "topicIds": [
+        "conversation",
+        "plans"
+    ],
+    "title": "We are engaged.",
+    "prompt": "Say this in Dutch.",
+    "answer": "We zijn verloofd.",
+    "dutch": "We zijn verloofd.",
+    "english": "We are engaged.",
+    "explanation": "Verloofd describes being engaged to marry. Use zijn: we zijn verloofd.",
+    "quote": "Verloofd = engaged",
+    "adapted": true,
+    "promptLanguage": "en",
+    "answerLanguage": "nl"
+}),
+  item("recall", "Say it in Dutch", {
+    "id": "recall-buitenland",
+    "lessonId": "2026-12-14",
+    "topicIds": [
+        "travel",
+        "prepositions"
+    ],
+    "title": "Abroad",
+    "prompt": "Say “We live abroad”.",
+    "answer": "We wonen in het buitenland.",
+    "dutch": "We wonen in het buitenland.",
+    "english": "Abroad",
+    "explanation": "Use in het buitenland for abroad. Buitenland takes het.",
+    "quote": "Buitenland = abroad",
+    "adapted": true,
+    "promptLanguage": "en",
+    "answerLanguage": "nl"
+}),
+  item("recall", "Say it in Dutch", {
+    "id": "recall-overheid",
+    "lessonId": "2026-12-14",
+    "topicIds": [
+        "daily-life",
+        "pronouns-articles"
+    ],
+    "title": "The government",
+    "prompt": "Say this in Dutch, including the article.",
+    "answer": "de overheid",
+    "dutch": "de overheid",
+    "english": "The government",
+    "explanation": "De overheid refers to government or public authorities. De regering refers more specifically to the governing cabinet.",
+    "quote": "De overheid = the government",
+    "adapted": true,
+    "promptLanguage": "en",
+    "answerLanguage": "nl"
+}),
+  item("recall", "Say it in English", {
+    "id": "recall-woning-krijgen",
+    "lessonId": "2026-12-14",
+    "topicIds": [
+        "daily-life"
+    ],
+    "title": "Hij kan geen woning krijgen.",
+    "prompt": "What does this mean in English?",
+    "answer": "He cannot get a home.",
+    "dutch": "Hij kan geen woning krijgen.",
+    "english": "He cannot get a home.",
+    "explanation": "De woning is a home or dwelling. Geen negates the noun: geen woning.",
+    "quote": "Hij kan geen woning krijgen.",
+    "adapted": true,
+    "promptLanguage": "nl",
+    "answerLanguage": "en",
+    "label": "Say it in English"
+}),
+  item("recall", "Say it in Dutch", {
+    "id": "recall-na-after",
+    "lessonId": "2026-12-14",
+    "topicIds": [
+        "prepositions",
+        "daily-life"
+    ],
+    "title": "After the lesson",
+    "prompt": "How do you say this short phrase?",
+    "answer": "na de les",
+    "dutch": "na de les",
+    "english": "After the lesson",
+    "explanation": "Na means after. Naar usually indicates direction, as in naar de les (to the lesson).",
+    "quote": "Na = after",
+    "adapted": true,
+    "promptLanguage": "en",
+    "answerLanguage": "nl"
+}),
+  item("contrast", "Say it and explain your choice", {
+    "id": "contrast-weg-voorbij",
+    "lessonId": "2026-12-14",
+    "topicIds": [
+        "word-choice",
+        "daily-life"
+    ],
+    "title": "Gone or over?",
+    "prompt": "My keys are gone. The party is over. Say both sentences.",
+    "answer": "Mijn sleutels zijn weg. Het feest is voorbij.",
+    "dutch": "Mijn sleutels zijn weg. Het feest is voorbij.",
+    "english": "Gone or over?",
+    "explanation": "Weg says something is absent. Voorbij says an event or period has ended.",
+    "quote": "Het is weg = it’s gone\u000bHet is voorbij = it’s over",
+    "adapted": true,
+    "promptLanguage": "en",
+    "answerLanguage": "nl"
+}),
+  item("contrast", "Say it and explain your choice", {
+    "id": "contrast-anderhalf",
+    "lessonId": "2026-12-14",
+    "topicIds": [
+        "word-choice",
+        "daily-life"
+    ],
+    "title": "An hour and a half; a day and a half",
+    "prompt": "Say both expressions in Dutch.",
+    "answer": "anderhalf uur · anderhalve dag",
+    "dutch": "anderhalf uur · anderhalve dag",
+    "english": "An hour and a half; a day and a half",
+    "explanation": "Use anderhalf with the het-word uur and anderhalve with the de-word dag. The noun stays singular.",
+    "quote": "Anderhalf = 1.5",
+    "adapted": true,
+    "promptLanguage": "en",
+    "answerLanguage": "nl"
+}),
+  item("contrast", "Say it and explain your choice", {
+    "id": "contrast-voorstellen-marriage",
+    "lessonId": "2026-12-14",
+    "topicIds": [
+        "word-choice",
+        "separable-verbs",
+        "plans"
+    ],
+    "title": "A suggestion or a marriage proposal?",
+    "prompt": "Say “I suggest going for a bike ride” and “I proposed to her”.",
+    "answer": "Ik stel voor om te gaan fietsen. Ik heb haar ten huwelijk gevraagd.",
+    "dutch": "Ik stel voor om te gaan fietsen. Ik heb haar ten huwelijk gevraagd.",
+    "english": "A suggestion or a marriage proposal?",
+    "explanation": "Voorstellen is separable: ik stel voor. For asking someone to marry you, use iemand ten huwelijk vragen.",
+    "quote": "Voorstellen = to propose",
+    "adapted": true,
+    "promptLanguage": "en",
+    "answerLanguage": "nl"
+}),
+  item("build", "Put the sentence together", {
+    "id": "build-were-cycling",
+    "lessonId": "2026-12-14",
+    "topicIds": [
+        "past-tense",
+        "word-order"
+    ],
+    "title": "We were cycling.",
+    "prompt": "We were cycling.",
+    "answer": "We waren aan het fietsen.",
+    "dutch": "We waren aan het fietsen.",
+    "english": "We were cycling.",
+    "explanation": "Waren aan het + infinitive describes an action that was in progress in the past.",
+    "quote": "We waren aan het fietsen = we were cycling",
+    "adapted": true,
+    "promptLanguage": "en",
+    "answerLanguage": "nl",
+    "tokens": [
+        "We",
+        "waren",
+        "aan het",
+        "fietsen."
+    ],
+    "acceptedAnswers": [
+        "We waren aan het fietsen."
+    ]
+}),
+  item("build", "Put the sentence together", {
+    "id": "build-not-enthusiastic",
+    "lessonId": "2026-12-14",
+    "topicIds": [
+        "conversation",
+        "word-order"
+    ],
+    "title": "It does not sound very enthusiastic.",
+    "prompt": "It does not sound very enthusiastic.",
+    "answer": "Het klinkt niet heel enthousiast.",
+    "dutch": "Het klinkt niet heel enthousiast.",
+    "english": "It does not sound very enthusiastic.",
+    "explanation": "Klinken means to sound. Niet heel enthousiast means not very enthusiastic.",
+    "quote": "Het klinkt niet heel enthousiast = It doesn’t sound very enthusiastic.",
+    "adapted": true,
+    "promptLanguage": "en",
+    "answerLanguage": "nl",
+    "tokens": [
+        "Het",
+        "klinkt",
+        "niet",
+        "heel",
+        "enthousiast."
+    ],
+    "acceptedAnswers": [
+        "Het klinkt niet heel enthousiast."
+    ]
+}),
+  item("build", "Put the sentence together", {
+    "id": "build-than-expected",
+    "lessonId": "2026-12-14",
+    "topicIds": [
+        "past-tense",
+        "word-order"
+    ],
+    "title": "It was more expensive than I had thought.",
+    "prompt": "It was more expensive than I had thought.",
+    "answer": "Het was duurder dan ik had gedacht.",
+    "dutch": "Het was duurder dan ik had gedacht.",
+    "english": "It was more expensive than I had thought.",
+    "explanation": "Use dan after a comparative such as duurder. In dan ik had gedacht, had gedacht expresses an earlier thought.",
+    "quote": "Dan gedacht … = than thought",
+    "adapted": true,
+    "promptLanguage": "en",
+    "answerLanguage": "nl",
+    "tokens": [
+        "Het",
+        "was",
+        "duurder",
+        "dan",
+        "ik",
+        "had gedacht."
+    ],
+    "acceptedAnswers": [
+        "Het was duurder dan ik had gedacht."
+    ]
+}),
+  item("recall", "Say it in English", {
+    "id": "recall-had-proposed",
+    "lessonId": "2026-12-14",
+    "topicIds": [
+        "past-tense",
+        "conversation"
+    ],
+    "title": "Ik had haar ten huwelijk gevraagd.",
+    "prompt": "Translate this into English. What does had tell you about the time?",
+    "answer": "I had proposed to her.",
+    "dutch": "Ik had haar ten huwelijk gevraagd.",
+    "english": "I had proposed to her.",
+    "explanation": "Had gevraagd is past perfect: the proposal happened before another moment in the past. The simple past meaning “I proposed” would be ik vroeg haar ten huwelijk; ik heb haar ten huwelijk gevraagd is also common in conversation.",
+    "quote": "Ik had haar ten huwelijk gevraagd = I proposed to her",
+    "adapted": true,
+    "promptLanguage": "nl",
+    "answerLanguage": "en",
+    "label": "Say it in English"
+}),
+  item("verb", "Change the time", {
+    "id": "verb-bezoeken-past-ik",
+    "lessonId": "2026-12-14",
+    "topicIds": [
+        "past-tense",
+        "daily-life"
+    ],
+    "title": "I visited the zoo yesterday.",
+    "prompt": "Ik bezoek vandaag de dierentuin. Say this about yesterday.",
+    "answer": "Ik bezocht gisteren de dierentuin.",
+    "dutch": "Ik bezocht gisteren de dierentuin.",
+    "english": "I visited the zoo yesterday.",
+    "explanation": "Bezoeken changes to bezocht in the singular past. In the plural: wij bezochten.",
+    "quote": "Bezoeken = to visit",
+    "adapted": true,
+    "promptLanguage": "en",
+    "answerLanguage": "nl",
+    "reference": [
+        {
+            "label": "Today",
+            "dutch": "Ik bezoek vandaag de dierentuin."
+        },
+        {
+            "label": "Yesterday",
+            "dutch": "Ik bezocht gisteren de dierentuin."
+        },
+        {
+            "label": "Completed",
+            "dutch": "Ik heb de dierentuin bezocht."
+        }
+    ]
+}),
+  item("verb", "Change the time", {
+    "id": "verb-bezoeken-completed-ik",
+    "lessonId": "2026-12-14",
+    "topicIds": [
+        "past-tense",
+        "daily-life"
+    ],
+    "title": "I have visited the zoo.",
+    "prompt": "Ik bezoek de dierentuin. Say this as a completed action.",
+    "answer": "Ik heb de dierentuin bezocht.",
+    "dutch": "Ik heb de dierentuin bezocht.",
+    "english": "I have visited the zoo.",
+    "explanation": "Use hebben with bezocht. Verbs beginning with the unstressed prefix be- do not add ge- to the participle.",
+    "quote": "Bezoeken = to visit",
+    "adapted": true,
+    "promptLanguage": "en",
+    "answerLanguage": "nl",
+    "reference": [
+        {
+            "label": "Today",
+            "dutch": "Ik bezoek vandaag de dierentuin."
+        },
+        {
+            "label": "Yesterday",
+            "dutch": "Ik bezocht gisteren de dierentuin."
+        },
+        {
+            "label": "Completed",
+            "dutch": "Ik heb de dierentuin bezocht."
+        }
+    ]
+}),
   item("recall", "Say it in Dutch", {
     "id": "recall-feestdagen",
     "lessonId": "2026-12-07",
