@@ -21,6 +21,7 @@ export const topics: PracticeTopic[] = [
 
 // Higher sortOrder means more recent material.
 export const lessons: PracticeLesson[] = [
+  { id: 'notes-2026-12-15', title: 'Messages, groceries and news', date: null, sortOrder: 2300, description: 'Undated additions imported on 15 December 2026.' },
   { id: '2026-12-14', title: 'Plans, proposals and the past', date: '2026-12-14', sortOrder: 2200, description: 'Talk about an engagement, distinguish useful expressions and describe past actions.' },
   { id: '2026-12-08', title: 'Experiences and value', date: '2026-12-08', sortOrder: 2100, description: 'Describe an experience and talk about time and value.' },
   { id: '2026-12-07', title: 'Holidays and possessives', date: '2026-12-07', sortOrder: 2000, description: 'Talk about holidays and choose possessive words.' },
@@ -154,6 +155,7 @@ export const lessons: PracticeLesson[] = [
 ];
 
 const sourceLabels: Record<string, string> = {
+  'notes-2026-12-15': 'Undated notes · imported 15 December 2026',
   '2026-12-14': '14 December · teacher’s notes',
   '2026-12-08': '8 December · teacher’s notes',
   '2026-12-07': '7 December · teacher’s notes',
@@ -328,6 +330,39 @@ function verbPair(content: {
 }
 
 const importedPracticeItems: PracticeItem[] = [
+  contrast({
+    id: 'contrast-boodschap-boodschappen', lessonId: 'notes-2026-12-15', topicIds: ['word-choice', 'shopping', 'conversation'],
+    title: 'A message or groceries?',
+    prompt: 'Say “I have a message for you” and “I am doing the grocery shopping”.',
+    answer: 'Ik heb een boodschap voor je. Ik doe boodschappen.',
+    dutch: 'Ik heb een boodschap voor je. Ik doe boodschappen.', english: 'I have a message for you. I am doing the grocery shopping.',
+    explanation: 'Boodschap can mean a message. Boodschappen doen means to do the grocery shopping. Context matters: boodschappen can also mean several messages.',
+    quote: 'De boodschap = the message', adapted: true,
+  }),
+  contrast({
+    id: 'contrast-nieuw-nieuws', lessonId: 'notes-2026-12-15', topicIds: ['word-choice', 'daily-life'],
+    title: 'New or news?', prompt: 'Say “My bike is new” and “I am watching the news”.',
+    answer: 'Mijn fiets is nieuw. Ik kijk naar het nieuws.',
+    dutch: 'Mijn fiets is nieuw. Ik kijk naar het nieuws.', english: 'My bike is new. I am watching the news.',
+    explanation: 'Nieuw is the adjective new. Het nieuws is the noun news, with a final s.',
+    quote: 'Het nieuws = the news', adapted: true,
+  }),
+  sentence({
+    id: 'build-nieuws-important', lessonId: 'notes-2026-12-15', topicIds: ['word-order', 'pronouns-articles'],
+    title: 'The news is important.', dutch: 'Het nieuws is belangrijk.', english: 'The news is important.',
+    explanation: 'Nieuws is singular and uncountable, so use is rather than zijn. The final s does not make it plural.',
+    quote: 'Het nieuws is belangrijk.', adapted: true,
+    tokens: ['Het nieuws', 'is', 'belangrijk.'],
+  }),
+  item('recall', 'Say it in English', {
+    id: 'recall-nieuwsberichten', lessonId: 'notes-2026-12-15', topicIds: ['conversation', 'pronouns-articles'],
+    title: 'Twee nieuwsberichten', prompt: 'Translate this into English. What is the singular Dutch noun?',
+    answer: 'Two news reports · het nieuwsbericht',
+    dutch: 'twee nieuwsberichten · het nieuwsbericht', english: 'Two news reports · the news report',
+    promptLanguage: 'nl', answerLanguage: 'en', label: 'Say it in English',
+    explanation: 'Use het nieuwsbericht for one report and de nieuwsberichten for several. Keep the s in nieuws- when forming the compound. Het nieuws itself stays singular.',
+    quote: 'Nieuwsberichten', adapted: true,
+  }),
   item("recall", "Say it in Dutch", {
     "id": "recall-dierentuin",
     "lessonId": "2026-12-14",

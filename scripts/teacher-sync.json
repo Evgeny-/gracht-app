@@ -2,35 +2,25 @@
   "schemaVersion": 1,
   "documentId": "1wWqXpMZOCuDrDPBumpbZlD_yh81TdCStvmaoHaJQcPQ",
   "normalization": "nfc-whitespace-v1",
-  "sourceHash": "sha256:826183d566e76ebf7128b02be499d406bde9310a39ef26a059a848498b709b9c",
-  "paragraphCount": 767,
-  "reviewedOn": "2026-12-14",
+  "sourceHash": "sha256:8ff653880b32d5e550f492d8d3aeb8821d51f2f79da70320211c0eb5f130f4b0",
+  "paragraphCount": 773,
+  "reviewedOn": "2026-12-15",
   "lastUpdate": {
     "lessonIds": [
-      "2026-12-14"
+      "notes-2026-12-15"
     ],
     "itemIds": [
-      "recall-dierentuin",
-      "recall-verlovingsfeest",
-      "recall-verloofd",
-      "recall-buitenland",
-      "recall-overheid",
-      "recall-woning-krijgen",
-      "recall-na-after",
-      "contrast-weg-voorbij",
-      "contrast-anderhalf",
-      "contrast-voorstellen-marriage",
-      "build-were-cycling",
-      "build-not-enthusiastic",
-      "build-than-expected",
-      "recall-had-proposed",
-      "verb-bezoeken-past-ik",
-      "verb-bezoeken-completed-ik"
+      "contrast-boodschap-boodschappen",
+      "contrast-nieuw-nieuws",
+      "build-nieuws-important",
+      "recall-nieuwsberichten"
     ],
     "skippedNotes": [
-      "The historical ten contraction is explained through the useful fixed marriage expression rather than a separate task.",
-      "Repeated visit vocabulary is developed through past and perfect forms; existing visit exercises remain unchanged.",
-      "The source marriage gloss is corrected to past perfect, and engagement party uses natural English."
+      "The additions have no separate lesson date; the import date is labelled explicitly.",
+      "Existing grocery and bicycle exercises remain. New tasks develop the context-dependent message/groceries distinction and nieuw/nieuws.",
+      "The corrected older veranderen typo is not quoted by existing exercises and changes no canonical answer.",
+      "The isolated fiets note adds no separate task.",
+      "The screenshot is retained and transcribed; its uncommon suggested news diminutives are omitted. Singular agreement and the countable nieuwsbericht distinction are practised instead."
     ]
   }
 }
