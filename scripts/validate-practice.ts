@@ -2,21 +2,29 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 
 import { DOCUMENT_URL, lessons, practiceItems, topics } from '../src/practice/library';
+import { verbItems } from '../src/verbs/library';
 import { parseSource, sourceTexts } from './lesson-source';
 
 const lessonIds = new Set(lessons.map((lesson) => lesson.id));
 const itemIds = new Set<string>();
 const topicIds = new Set(topics.map((topic) => topic.id));
 const kinds = new Map<string, number>();
-const wordBag = (text: string) =>
+const normalize = (text: string) =>
   text
     .toLocaleLowerCase('nl')
     .replace(/[‘’]/g, "'")
     .replace(/[.,!?;:]/g, '')
-    .split(/\s+/)
-    .filter(Boolean)
-    .sort()
-    .join('|');
+    .replace(/\s+/g, ' ')
+    .trim();
+
+// Each chip must be usable as a whole, including chips with multiple words.
+function canBuild(answer: string, chips: string[]): boolean {
+  if (!chips.length) return answer === '';
+  return chips.some((chip, index) => {
+    if (answer !== chip && !answer.startsWith(`${chip} `)) return false;
+    return canBuild(answer.slice(chip.length).trimStart(), chips.filter((_, i) => i !== index));
+  });
+}
 
 assert.equal(lessonIds.size, lessons.length, 'Duplicate lesson ID');
 assert.equal(topicIds.size, topics.length, 'Duplicate topic ID');
@@ -36,17 +44,29 @@ for (const entry of practiceItems) {
   assert(entry.source.label && entry.source.quote, `Missing source: ${entry.id}`);
   kinds.set(entry.kind, (kinds.get(entry.kind) ?? 0) + 1);
 
-  if (entry.kind === 'build') {
-    assert(entry.tokens && entry.tokens.length > 1, `Missing tokens: ${entry.id}`);
-    assert(entry.acceptedAnswers, `Missing accepted answers: ${entry.id}`);
-    assert(entry.acceptedAnswers.includes(entry.answer), `Model answer is not accepted: ${entry.id}`);
-    for (const accepted of entry.acceptedAnswers) {
-      assert.equal(wordBag(accepted), wordBag(entry.tokens.join(' ')), `Unbuildable answer: ${entry.id}: ${accepted}`);
-    }
-  }
   if (entry.kind === 'verb') {
     assert.equal(entry.reference?.length, 3, `Missing verb reference: ${entry.id}`);
     assert(entry.source.adapted, `Transformation must be labelled as adapted: ${entry.id}`);
+  }
+}
+
+for (const entry of [...practiceItems, ...verbItems]) {
+  if (/(?:^|[.!?]\s+)(?:choose|pick|select)\b/i.test(entry.prompt)) {
+    assert(entry.choice, `Prompt asks to choose without visible options: ${entry.id}`);
+  }
+  if (entry.choice) {
+    assert(entry.kind === 'contrast', `Choice is only supported for contrasts: ${entry.id}`);
+    const options = entry.choice.options.map(normalize);
+    assert(options.length >= 2 && options.every(Boolean) && new Set(options).size === options.length, `Invalid options: ${entry.id}`);
+    assert(entry.choice.options.includes(entry.choice.correct), `Correct choice is unavailable: ${entry.id}`);
+  }
+  if (entry.kind !== 'build') continue;
+  assert(entry.tokens && entry.tokens.length > 1, `Missing tokens: ${entry.id}`);
+  assert(entry.acceptedAnswers && entry.acceptedAnswers.includes(entry.answer), `Model answer is not accepted: ${entry.id}`);
+  const chips = entry.tokens.map(normalize);
+  assert(chips.every(Boolean), `Blank chip: ${entry.id}`);
+  for (const accepted of entry.acceptedAnswers) {
+    assert(canBuild(normalize(accepted), chips), `Unbuildable answer: ${entry.id}: ${accepted}`);
   }
 }
 

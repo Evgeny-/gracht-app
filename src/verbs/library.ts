@@ -370,7 +370,7 @@ function tasks(verb: IrregularVerb): PracticeItem[] {
     {
       ...base, id: `irregular-${verb.id}-sentence`, kind: 'build', verbTask: 'sentence',
       label: 'Build · simple past', promptLanguage: 'en', answerLanguage: 'nl',
-      title: `${verb.infinitive} in a sentence`, cue: 'Use the simple past (OVT) and the words below.',
+      title: `${verb.infinitive} in a sentence`, cue: 'Use the simple past (OVT).',
       prompt: verb.examples.pastSingular.english, answer: verb.examples.pastSingular.dutch,
       explanation: `The past form is ${verb.past.singular}. The finite verb comes second in these statements.`,
       tokens: verb.examples.pastSingular.dutch.split(' '), acceptedAnswers: sentenceOrders(verb),

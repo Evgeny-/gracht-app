@@ -8,9 +8,23 @@ import type { PracticeItem, PracticeRating } from './types';
 
 export const kindLabels = { recall: 'Say it in Dutch', contrast: 'Know the difference', build: 'Build a phrase', verb: 'Change the sentence' };
 export const kindIcons = { recall: MessageCircle, contrast: GitCompareArrows, build: Layers2, verb: Shuffle };
+export const practiceLabel = (item: PracticeItem) =>
+  item.label ?? (item.choice ? 'Choose an answer' : kindLabels[item.kind]);
 
 function normalize(text: string) {
-  return text.toLocaleLowerCase('nl').replace(/[.,!?;:]/g, '').replace(/\s+/g, ' ').trim();
+  return text.toLocaleLowerCase('nl').replace(/[‘’]/g, "'").replace(/[.,!?;:]/g, '').replace(/\s+/g, ' ').trim();
+}
+
+function recallInstruction(item: PracticeItem) {
+  const prompt = item.prompt.trim();
+  if (normalize(prompt) === normalize(item.title)) return item.verbId ? item.cue : '';
+  if (prompt === 'Say this in Dutch.' || (item.answerLanguage === 'en' &&
+    /^(?:What does this mean in English\?|Translate into English\.|Give the English meaning\.)$/u.test(prompt))) return '';
+
+  // Remove a repeated quote only when it matches the heading and has no qualifier.
+  const repeated = /^(Say|How do you say) “([^”]+)”(?:[.?]|$)\s*(.*)$/u.exec(prompt);
+  if (repeated && normalize(repeated[2]) === normalize(item.title)) return repeated[3];
+  return prompt;
 }
 
 type PracticeCardProps = {
@@ -24,6 +38,7 @@ export function PracticeCard({ item, busy, voiceURI, onRate }: PracticeCardProps
   const [revealed, setRevealed] = useState(false);
   const [wordsVisible, setWordsVisible] = useState(false);
   const [chosen, setChosen] = useState<number[]>([]);
+  const [selectedOption, setSelectedOption] = useState<string>();
   const [tokenOrder] = useState(() => {
     const order = (item.tokens ?? []).map((_, index) => index);
     for (let index = order.length - 1; index > 0; index--) {
@@ -36,15 +51,13 @@ export function PracticeCard({ item, busy, voiceURI, onRate }: PracticeCardProps
   const [reference, setReference] = useState(0);
   const [audioError, setAudioError] = useState('');
   const KindIcon = kindIcons[item.kind];
-  const label = item.label ?? kindLabels[item.kind];
-  const recallHint = item.kind === 'recall'
-    ? item.verbId
-      ? item.prompt === item.title ? '' : item.prompt
-      : item.prompt.replace(/^(?:How do you say [^?]+\?|Say [^.]+\.)\s*(?:Then\s+)?/u, '').replace(/^./u, (letter) => letter.toUpperCase())
-    : '';
+  const label = practiceLabel(item);
+  const instruction = item.kind === 'recall' ? recallInstruction(item) : item.verbId ? item.cue : '';
   const assembled = chosen.map((index) => item.tokens?.[index]).join(' ');
   const matches = [item.answer, ...(item.acceptedAnswers ?? [])].some((answer) => normalize(answer) === normalize(assembled));
   const wordsHidden = item.kind === 'build' && Boolean(item.tokens?.length) && !wordsVisible;
+  const sentenceComplete = item.kind === 'build' && Boolean(item.tokens?.length) && chosen.length === item.tokens?.length;
+  const revealLabel = item.choice ? 'Check answer' : wordsHidden ? 'Show words' : sentenceComplete ? 'Compare my sentence' : 'Show the answer';
 
   function listen() {
     setAudioError('');
@@ -60,8 +73,20 @@ export function PracticeCard({ item, busy, voiceURI, onRate }: PracticeCardProps
 
       <div className="practice-prompt">
         <h2 lang={item.promptLanguage}>{item.kind === 'recall' ? item.title : item.prompt}</h2>
-        {recallHint ? <p className="practice-task-description">{recallHint}</p> : null}
+        {instruction ? <p className="practice-task-description">{instruction}</p> : null}
       </div>
+
+      {item.choice ? (
+        <div className="phrase-builder__bank practice-options" role="group" aria-label="Answer options">
+          {item.choice.options.map((option) => (
+            <button type="button" className="phrase-piece" key={option}
+              aria-pressed={selectedOption === option} disabled={revealed || busy}
+              onClick={() => setSelectedOption(option)}>
+              {option}
+            </button>
+          ))}
+        </div>
+      ) : null}
 
       {item.kind === 'build' && item.tokens && wordsVisible ? (
         <div className="phrase-builder">
@@ -76,8 +101,11 @@ export function PracticeCard({ item, busy, voiceURI, onRate }: PracticeCardProps
 
       {revealed ? (
         <div className="practice-answer" aria-live="polite">
+          {item.choice ? <p className="practice-builder-feedback">
+            {selectedOption === item.choice.correct ? 'Correct.' : `Correct choice: ${item.choice.correct}.`}
+          </p> : null}
           <AnswerContent item={item} action={<button type="button" className="practice-listen" onClick={listen} aria-label="Listen to the Dutch example"><Volume2 size={18} /></button>} />
-          {item.kind === 'build' && chosen.length > 0 ? <p className="practice-builder-feedback">{matches ? <><Check size={15} /> Your sentence works.</> : 'Compare your sentence with the example above.'}</p> : null}
+          {sentenceComplete ? <p className="practice-builder-feedback">{matches ? <><Check size={15} /> Your sentence works.</> : 'Compare your sentence with the example above.'}</p> : null}
           {item.verbId && item.reference?.length ? (
             <details className="verb-question-reference">
               <summary>All forms</summary>
@@ -103,7 +131,7 @@ export function PracticeCard({ item, busy, voiceURI, onRate }: PracticeCardProps
             </div>
           </fieldset>
         ) : (
-          <Button tone="primary" size="lg" className="practice-reveal" disabled={busy} onClick={() => wordsHidden ? setWordsVisible(true) : setRevealed(true)}><Eye size={19} />{wordsHidden ? 'Show words' : item.kind === 'build' ? 'Compare my sentence' : 'Show the answer'}</Button>
+          <Button tone="primary" size="lg" className="practice-reveal" disabled={busy || (Boolean(item.choice) && !selectedOption)} onClick={() => wordsHidden ? setWordsVisible(true) : setRevealed(true)}><Eye size={19} />{revealLabel}</Button>
         )}
       </div>
     </article>

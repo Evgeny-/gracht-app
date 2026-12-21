@@ -37,6 +37,7 @@ export type PracticeItem = {
   };
   tokens?: string[];
   acceptedAnswers?: string[];
+  choice?: { options: string[]; correct: string };
   reference?: { label: string; dutch: string }[];
 };
 

@@ -657,11 +657,11 @@ const importedPracticeItems: PracticeItem[] = [
     "word-choice"
   ],
   "title": "The most beautiful city; the most interesting subject",
-  "prompt": "Complete both: Amsterdam is ___ stad van Nederland. Wiskunde is ___ vak.",
+  "prompt": "Say “Amsterdam is the most beautiful city in the Netherlands” and “Mathematics is the most interesting subject”.",
   "answer": "Amsterdam is de mooiste stad van Nederland. Wiskunde is het interessantste vak.",
   "dutch": "Amsterdam is de mooiste stad van Nederland. Wiskunde is het interessantste vak.",
   "english": "The most beautiful city; the most interesting subject",
-  "explanation": "Use de mooiste with de stad and het interessantste with het vak. Both superlatives take -ste.",
+  "explanation": "Use de mooiste with de stad and het interessantste with het vak. The forms are mooi → mooist → mooiste and interessant → interessantst → interessantste.",
   "quote": "Wiskunde is het interessantste vak.",
   "adapted": true
 }),
@@ -867,10 +867,10 @@ const importedPracticeItems: PracticeItem[] = [
   item('recall', 'Say it in English', {
     id: 'recall-nieuwsberichten', lessonId: 'notes-2026-12-15', topicIds: ['conversation', 'pronouns-articles'],
     title: 'Twee nieuwsberichten', prompt: 'Translate this into English. What is the singular Dutch noun?',
-    answer: 'Two news reports · het nieuwsbericht',
-    dutch: 'twee nieuwsberichten · het nieuwsbericht', english: 'Two news reports · the news report',
+    answer: 'Two news reports',
+    dutch: 'twee nieuwsberichten', english: 'Two news reports',
     promptLanguage: 'nl', answerLanguage: 'en', label: 'Say it in English',
-    explanation: 'Use het nieuwsbericht for one report and de nieuwsberichten for several. Keep the s in nieuws- when forming the compound. Het nieuws itself stays singular.',
+    explanation: 'The singular is het nieuwsbericht (a news report). The plural is de nieuwsberichten. Keep the s in nieuws- when forming the compound. Het nieuws itself stays singular.',
     quote: 'Nieuwsberichten', adapted: true,
   }),
   item("recall", "Say it in Dutch", {
@@ -1026,7 +1026,7 @@ const importedPracticeItems: PracticeItem[] = [
         "daily-life"
     ],
     "title": "An hour and a half; a day and a half",
-    "prompt": "Say both expressions in Dutch.",
+    "prompt": "Say “an hour and a half” and “a day and a half” in Dutch.",
     "answer": "anderhalf uur · anderhalve dag",
     "dutch": "anderhalf uur · anderhalve dag",
     "english": "An hour and a half; a day and a half",
@@ -1639,7 +1639,7 @@ const importedPracticeItems: PracticeItem[] = [
         "word-order"
     ],
     "title": "What time do you usually go to bed?",
-    "prompt": "What time do you usually go to bed?",
+    "prompt": "What time do you usually go to bed? Use u.",
     "answer": "Hoe laat gaat u meestal naar bed?",
     "dutch": "Hoe laat gaat u meestal naar bed?",
     "english": "What time do you usually go to bed?",
@@ -1665,7 +1665,7 @@ const importedPracticeItems: PracticeItem[] = [
         "word-order"
     ],
     "title": "What time do you get up?",
-    "prompt": "What time do you get up?",
+    "prompt": "What time do you get up? Use u.",
     "answer": "Hoe laat staat u op?",
     "dutch": "Hoe laat staat u op?",
     "english": "What time do you get up?",
@@ -1912,16 +1912,17 @@ const importedPracticeItems: PracticeItem[] = [
 }),
   item("contrast", "Know the difference", {
     "id": "contrast-passive-mistake",
+    "revision": 2,
     "lessonId": "2026-11-24",
     "topicIds": [
         "word-order"
     ],
     "title": "A mistake is being made",
-    "prompt": "Say “A mistake is being made”.",
-    "answer": "Een fout wordt gemaakt.",
-    "dutch": "Een fout wordt gemaakt.",
+    "prompt": "Say “A mistake is being made” in Dutch. Start with er.",
+    "answer": "Er wordt een fout gemaakt.",
+    "dutch": "Er wordt een fout gemaakt.",
     "english": "A mistake is being made",
-    "explanation": "Een fout is the subject. Wordt plus gemaakt forms the passive.",
+    "explanation": "Wordt gemaakt forms the passive. Starting with er sounds natural when introducing an unspecified mistake.",
     "quote": "Een fout wordt gemaakt.",
     "adapted": true
 }),
@@ -1942,13 +1943,14 @@ const importedPracticeItems: PracticeItem[] = [
 }),
   item("contrast", "Know the difference", {
     "id": "contrast-er-omit-bus",
+    "choice": { "options": ["Yes", "No"], "correct": "No" },
     "lessonId": "2026-11-24",
     "topicIds": [
         "word-choice",
         "prepositions"
     ],
     "title": "Do you need er?",
-    "prompt": "Complete “Wacht je … al lang op de bus?” Do you need er here?",
+    "prompt": "Do you need er to refer to the bus in “Wacht je al lang op de bus?”",
     "answer": "Wacht je al lang op de bus?",
     "dutch": "Wacht je al lang op de bus?",
     "english": "Do you need er?",
@@ -2705,7 +2707,7 @@ const importedPracticeItems: PracticeItem[] = [
   contrast({
     id: 'contrast-alles-alle-woorden', lessonId: '2026-11-10', topicIds: ['word-choice', 'pronouns-articles'],
     title: 'Everything or all the words',
-    prompt: 'Say “I understand everything” and “I understand all the words”. Choose alles or alle.',
+    prompt: 'Say “I understand everything” and “I understand all the words”. Use alles in one sentence and alle in the other.',
     answer: 'Ik begrijp alles. / Ik begrijp alle woorden.',
     dutch: 'Ik begrijp alles. Ik begrijp alle woorden.', english: 'I understand everything. I understand all the words.',
     explanation: 'Alles stands on its own and means everything. Alle goes before the plural noun woorden here.',
@@ -3752,7 +3754,7 @@ const earlierPracticeItems: PracticeItem[] = [
     title: 'Invite someone for dinner', dutch: 'Ik wil je uitnodigen om zaterdag bij ons te komen eten.', english: 'I want to invite you to come and eat at our place on Saturday.',
     explanation: 'Om … te introduces what you are inviting the person to do.',
     quote: 'Daarom wil ik je uitnodigen om komende zaterdag bij ons te komen eten', adapted: true,
-    tokens: ['Ik wil', 'je uitnodigen', 'om zaterdag', 'bij ons', 'te komen eten.'],
+    tokens: ['Ik wil', 'je uitnodigen', 'om', 'zaterdag', 'bij ons', 'te komen eten.'],
     acceptedAnswers: ['Ik wil je uitnodigen om zaterdag bij ons te komen eten.', 'Ik wil je uitnodigen om bij ons zaterdag te komen eten.'],
   }),
   vocabulary({
@@ -3969,7 +3971,7 @@ const earlierPracticeItems: PracticeItem[] = [
   }),
   contrast({
     id: 'contrast-zijn-haar', lessonId: '2026-08-25', topicIds: ['pronouns-articles', 'word-choice'],
-    title: 'His and her', prompt: 'Say “his car”, then “her car”. Which word refers to the owner?',
+    title: 'His and her', prompt: 'Say “his car”, then “her car”. Does the Dutch possessive agree with the owner or with the thing they own?',
     answer: 'zijn auto / haar auto', explanation: 'Zijn means his here; haar means her. These words refer to the owner, while auto remains the same.',
     dutch: 'Zijn auto staat naast haar auto.', english: 'His car is beside her car.', quote: 'Hij → zijn', adapted: true,
   }),
@@ -4253,9 +4255,10 @@ const recentPracticeItems: PracticeItem[] = [
   }),
   contrast({
     id: 'contrast-weten-information',
+    choice: { options: ['weet', 'ken'], correct: 'weet' },
     lessonId: '2026-10-05',
     title: 'Knowing information',
-    prompt: 'You do not know whether we have a lesson tomorrow. Say that, and explain your choice of weten or kennen.',
+    prompt: 'Choose the verb that fits: “Ik ___ niet of wij morgen les hebben.”',
     answer: 'Ik weet niet of wij morgen les hebben.',
     explanation: 'Weten introduces information: here, whether a lesson is happening. Kennen describes familiarity with someone or something.',
     dutch: 'Ik weet niet of wij morgen les hebben.',
@@ -4264,9 +4267,10 @@ const recentPracticeItems: PracticeItem[] = [
   }),
   contrast({
     id: 'contrast-kennen-person',
+    choice: { options: ['weet', 'ken'], correct: 'ken' },
     lessonId: '2026-10-05',
     title: 'Knowing a person',
-    prompt: 'Say “I don’t know this woman”. Explain why kennen fits this situation.',
+    prompt: 'Choose the verb that fits: “Ik ___ deze vrouw niet.”',
     answer: 'Ik ken deze vrouw niet.',
     explanation: 'Kennen expresses familiarity with a person. Compare: Ik weet niet wie zij is, which asks about information.',
     dutch: 'Ik ken deze vrouw niet.',
@@ -4275,9 +4279,10 @@ const recentPracticeItems: PracticeItem[] = [
   }),
   contrast({
     id: 'contrast-krijgen-receive',
+    choice: { options: ['haal', 'krijg'], correct: 'krijg' },
     lessonId: '2026-10-05',
     title: 'Getting something from someone',
-    prompt: 'Someone gives you the money. Say “I receive the money”. How does this differ from halen?',
+    prompt: 'Someone gives you the money. Choose the verb that fits: “Ik ___ het geld.”',
     answer: 'Ik krijg het geld.',
     explanation: 'Krijgen fits receiving the money. Halen describes going to get or collect it yourself.',
     dutch: 'Ik krijg het geld.',
@@ -4287,9 +4292,10 @@ const recentPracticeItems: PracticeItem[] = [
   }),
   contrast({
     id: 'contrast-halen-collect',
+    choice: { options: ['haal', 'krijg'], correct: 'haal' },
     lessonId: '2026-10-05',
     title: 'Going to get something',
-    prompt: 'You go to collect the money yourself. Say “I’ll get the money”. Explain why halen fits.',
+    prompt: 'You go to collect the money yourself. Choose the verb that fits: “Ik ___ het geld.”',
     answer: 'Ik haal het geld.',
     explanation: 'Halen describes fetching or collecting something. Krijgen would focus on receiving it.',
     dutch: 'Ik haal het geld.',
@@ -4299,9 +4305,10 @@ const recentPracticeItems: PracticeItem[] = [
   }),
   contrast({
     id: 'contrast-bedoelen-intention',
+    choice: { options: ['bedoel', 'beteken'], correct: 'bedoel' },
     lessonId: '2026-10-05',
     title: 'What someone means',
-    prompt: 'Ask a person “What do you mean by that?” Explain your choice of bedoelen or betekenen.',
+    prompt: 'Ask someone what they mean. Choose the verb that fits: “Wat ___ je daarmee?”',
     answer: 'Wat bedoel je daarmee?',
     explanation: 'Bedoelen asks what someone intends to express. Betekenen concerns the meaning or significance of something.',
     dutch: 'Wat bedoel je daarmee?',
@@ -4311,9 +4318,10 @@ const recentPracticeItems: PracticeItem[] = [
   }),
   contrast({
     id: 'contrast-betekenen-word',
+    choice: { options: ['bedoelt', 'betekent'], correct: 'betekent' },
     lessonId: '2026-10-05',
     title: 'What a word means',
-    prompt: 'Ask “What does this word mean?” Explain how that differs from asking what a person means.',
+    prompt: 'Ask what a word means. Choose the verb that fits: “Wat ___ dit woord?”',
     answer: 'Wat betekent dit woord?',
     explanation: 'Betekenen asks about meaning. Wat bedoel je? asks about the intention behind what someone says.',
     dutch: 'Wat betekent dit woord?',
@@ -4326,9 +4334,10 @@ const recentPracticeItems: PracticeItem[] = [
   // The source document's touch/no-touch rule is not a valid distinction.
   contrast({
     id: 'contrast-take-train',
+    choice: { options: ['Only nemen', 'Only pakken', 'Both nemen and pakken'], correct: 'Both nemen and pakken' },
     lessonId: '2026-10-05',
     title: 'Taking the train',
-    prompt: 'Say “I take the train”. Can you use nemen, pakken, or both here?',
+    prompt: 'Which verbs work for “I take the train” in everyday Dutch?',
     answer: 'Ik neem de trein. / Ik pak de trein.',
     explanation: 'Both work. Nemen and pakken overlap in this expression. Pakken often sounds more conversational. Touching something is not the distinction.',
     dutch: 'Ik neem de trein. / Ik pak de trein.',
@@ -4352,7 +4361,7 @@ const recentPracticeItems: PracticeItem[] = [
     id: 'contrast-take-break',
     lessonId: '2026-10-05',
     title: 'Taking a break',
-    prompt: 'Say “I’m taking a break”. Which complete Dutch expression would you use?',
+    prompt: 'Say “I’m taking a break” in Dutch. One natural expression is enough.',
     answer: 'Ik neem een pauze. / Ik houd pauze.',
     explanation: 'Een pauze nemen and pauze houden are useful expressions. Learn the whole phrase: English take changes with the situation.',
     dutch: 'Ik neem een pauze.',

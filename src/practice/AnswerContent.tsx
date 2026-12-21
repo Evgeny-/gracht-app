@@ -4,8 +4,11 @@ import type { ReactNode } from 'react';
 import type { PracticeItem } from './types';
 
 export function AnswerContent({ item, action }: { item: PracticeItem; action?: ReactNode }) {
-  const answer = item.kind === 'recall' ? item.answer.split(' · ')[0] : item.answer;
-  const hasExample = !answer.includes(item.dutch);
+  const exampleSuffix = ` · ${item.dutch}`;
+  const answer = item.kind === 'recall' && item.answer.endsWith(exampleSuffix)
+    ? item.answer.slice(0, -exampleSuffix.length)
+    : item.answer;
+  const hasExample = !answer.includes(item.dutch) && !(item.answerLanguage === 'en' && item.dutch === item.title);
   const repeatsTranslation = item.answerLanguage === 'en' && answer === item.english;
 
   return <div className={`answer-content answer-content--${item.kind}`}>

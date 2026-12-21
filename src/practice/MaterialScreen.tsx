@@ -4,7 +4,7 @@ import { useMemo, useState } from 'react';
 import { Button } from '../components/Button';
 import { AnswerContent } from './AnswerContent';
 import { DOCUMENT_URL, lessons, practiceItems, topics } from './library';
-import { kindIcons, kindLabels } from './PracticeCard';
+import { kindIcons, practiceLabel } from './PracticeCard';
 import type { PracticeItem, PracticeScope, PracticeState } from './types';
 
 type Props = {
@@ -70,7 +70,7 @@ export function MaterialScreen({ states, busy, onRestore, onPractise }: Props) {
           const selectionId = `${group.id}:${item.id}`;
           const isSelected = selected === selectionId;
           return <article className="material-entry" key={item.id} data-open={isSelected}>
-            <button className="material-entry__toggle" type="button" aria-expanded={isSelected} onClick={() => setSelected(isSelected ? undefined : selectionId)}><span className={`material-entry__icon material-entry__icon--${item.kind}`}><Icon size={17} /></span><span className="material-entry__title"><strong>{item.title}</strong><small>{kindLabels[item.kind]}</small></span><ChevronDown size={16} /></button>
+            <button className="material-entry__toggle" type="button" aria-expanded={isSelected} onClick={() => setSelected(isSelected ? undefined : selectionId)}><span className={`material-entry__icon material-entry__icon--${item.kind}`}><Icon size={17} /></span><span className="material-entry__title"><strong>{item.title}</strong><small>{practiceLabel(item)}</small></span><ChevronDown size={16} /></button>
             {isSelected ? <div className="material-entry__detail">
               <p className="material-entry__prompt">{item.prompt}</p>
               <AnswerContent item={item} />

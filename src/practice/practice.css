@@ -111,6 +111,8 @@
 .phrase-builder__bank { display: flex; gap: 8px; flex-wrap: wrap; }
 .phrase-piece { min-height: 43px; padding: 10px 14px; border: 0; background: linear-gradient(180deg, var(--p-paper), var(--p-inset)); color: var(--p-text); font-size: 14px; border-radius: 9px; box-shadow: inset 0 0 0 1px var(--p-line), 0 2px 0 var(--p-line); }
 .phrase-piece--chosen { background: var(--p-paper); color: var(--p-blue); }
+.practice-options { margin-bottom: 24px; }
+.practice-options .phrase-piece[aria-pressed="true"] { color: var(--p-blue); box-shadow: inset 0 0 0 2px var(--p-blue); }
 .practice-shell .phrase-piece--chosen:disabled { opacity: 1; color: var(--p-text); }
 .phrase-piece:active { transform: translateY(1px); box-shadow: inset 0 0 0 1px var(--p-line); }
 .phrase-reset { min-width: 40px; justify-content: center; }
