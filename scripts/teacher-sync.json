@@ -2,25 +2,48 @@
   "schemaVersion": 1,
   "documentId": "1wWqXpMZOCuDrDPBumpbZlD_yh81TdCStvmaoHaJQcPQ",
   "normalization": "nfc-whitespace-v1",
-  "sourceHash": "sha256:8ff653880b32d5e550f492d8d3aeb8821d51f2f79da70320211c0eb5f130f4b0",
-  "paragraphCount": 773,
-  "reviewedOn": "2026-12-15",
+  "sourceHash": "sha256:70dd34298efbc2084acf732acf758cff378a05a63e8d2ae82f8071a2aa236056",
+  "paragraphCount": 795,
+  "reviewedOn": "2026-12-21",
   "lastUpdate": {
     "lessonIds": [
-      "notes-2026-12-15"
+      "2026-12-21"
     ],
     "itemIds": [
-      "contrast-boodschap-boodschappen",
-      "contrast-nieuw-nieuws",
-      "build-nieuws-important",
-      "recall-nieuwsberichten"
+      "recall-inderdaad",
+      "recall-onverwachts",
+      "recall-geschiedenis",
+      "recall-geluk",
+      "recall-gevaar",
+      "recall-mening",
+      "contrast-helemaal",
+      "contrast-eens-oneens",
+      "build-prepare-exam",
+      "recall-rekening-houden",
+      "recall-trots-op",
+      "verb-deelnemen-past-ik",
+      "verb-deelnemen-completed-ik",
+      "contrast-afhankelijk",
+      "contrast-als-of",
+      "build-paris-busier",
+      "contrast-superlative-articles",
+      "contrast-vaak-vak",
+      "build-hoe-beter",
+      "recall-waarschuwen",
+      "recall-geinteresseerd",
+      "recall-moeite-met",
+      "recall-vergist-adres",
+      "recall-concentreren-op",
+      "recall-werken-aan",
+      "recall-spreken-over",
+      "recall-bang-voor"
     ],
     "skippedNotes": [
-      "The additions have no separate lesson date; the import date is labelled explicitly.",
-      "Existing grocery and bicycle exercises remain. New tasks develop the context-dependent message/groceries distinction and nieuw/nieuws.",
-      "The corrected older veranderen typo is not quoted by existing exercises and changes no canonical answer.",
-      "The isolated fiets note adds no separate task.",
-      "The screenshot is retained and transcribed; its uncommon suggested news diminutives are omitted. Singular agreement and the countable nieuwsbericht distinction are practised instead."
+      "The ambiguous isolated gelijk and faculteit fragments add no separate task. Vergelijk is an imperative; its comparison practice is covered by the new sentence tasks.",
+      "Existing meeting, registration and responsibility practice is retained instead of duplicated. Basic place and time prepositions in the image overlap existing material; bang voor is new.",
+      "Repeated better-than examples are represented by a neutral city comparison and superlative tasks.",
+      "The source als gloss is narrowed to the condition versus indirect-question contrast; als can also express time.",
+      "All three new exercise images were inspected and transcribed. Blank prepositions were supplied in adapted canonical answers."
     ]
   }
 }

@@ -21,6 +21,7 @@ export const topics: PracticeTopic[] = [
 
 // Higher sortOrder means more recent material.
 export const lessons: PracticeLesson[] = [
+  { id: '2026-12-21', title: 'Opinions, comparisons and prepositions', date: '2026-12-21', sortOrder: 2400, description: 'Agree, compare and use verbs with their prepositions.' },
   { id: 'notes-2026-12-15', title: 'Messages, groceries and news', date: null, sortOrder: 2300, description: 'Undated additions imported on 15 December 2026.' },
   { id: '2026-12-14', title: 'Plans, proposals and the past', date: '2026-12-14', sortOrder: 2200, description: 'Talk about an engagement, distinguish useful expressions and describe past actions.' },
   { id: '2026-12-08', title: 'Experiences and value', date: '2026-12-08', sortOrder: 2100, description: 'Describe an experience and talk about time and value.' },
@@ -155,6 +156,7 @@ export const lessons: PracticeLesson[] = [
 ];
 
 const sourceLabels: Record<string, string> = {
+  '2026-12-21': '21 December · teacher’s notes',
   'notes-2026-12-15': 'Undated notes · imported 15 December 2026',
   '2026-12-14': '14 December · teacher’s notes',
   '2026-12-08': '8 December · teacher’s notes',
@@ -330,6 +332,514 @@ function verbPair(content: {
 }
 
 const importedPracticeItems: PracticeItem[] = [
+  item("recall", "Say it in Dutch", {
+  "id": "recall-inderdaad",
+  "lessonId": "2026-12-21",
+  "topicIds": [
+    "conversation"
+  ],
+  "title": "Indeed",
+  "prompt": "Give a short Dutch reply confirming that something is true.",
+  "answer": "Inderdaad.",
+  "dutch": "Inderdaad.",
+  "english": "Indeed",
+  "explanation": "Inderdaad means indeed or that is right. It confirms what someone has just said.",
+  "quote": "Inderdaad = indeed",
+  "adapted": true
+}),
+  item("recall", "Say it in English", {
+  "id": "recall-onverwachts",
+  "lessonId": "2026-12-21",
+  "topicIds": [
+    "conversation",
+    "past-tense"
+  ],
+  "title": "Hij kwam onverwachts.",
+  "prompt": "What does this mean in English?",
+  "answer": "He came unexpectedly.",
+  "dutch": "Hij kwam onverwachts.",
+  "english": "He came unexpectedly.",
+  "explanation": "Onverwachts describes something happening unexpectedly, often suddenly. Onverwacht also works here.",
+  "quote": "Onverwachts = unexpected",
+  "adapted": true,
+  "promptLanguage": "nl",
+  "answerLanguage": "en",
+  "label": "Say it in English"
+}),
+  item("recall", "Say it in Dutch", {
+  "id": "recall-geschiedenis",
+  "lessonId": "2026-12-21",
+  "topicIds": [
+    "daily-life",
+    "pronouns-articles"
+  ],
+  "title": "History",
+  "prompt": "Say the Dutch noun with its article.",
+  "answer": "de geschiedenis",
+  "dutch": "de geschiedenis",
+  "english": "History",
+  "explanation": "Geschiedenis takes de. It can mean history or a particular history or story.",
+  "quote": "De geschiedenis = the history",
+  "adapted": true
+}),
+  item("recall", "Say it in Dutch", {
+  "id": "recall-geluk",
+  "lessonId": "2026-12-21",
+  "topicIds": [
+    "conversation",
+    "daily-life"
+  ],
+  "title": "I am lucky.",
+  "prompt": "Say “I am lucky”.",
+  "answer": "Ik heb geluk.",
+  "dutch": "Ik heb geluk.",
+  "english": "I am lucky.",
+  "explanation": "Het geluk means luck or happiness. For being lucky, say geluk hebben.",
+  "quote": "Het geluk = luck",
+  "adapted": true
+}),
+  item("recall", "Say it in Dutch", {
+  "id": "recall-gevaar",
+  "lessonId": "2026-12-21",
+  "topicIds": [
+    "daily-life",
+    "pronouns-articles"
+  ],
+  "title": "The danger",
+  "prompt": "Say the Dutch noun with its article.",
+  "answer": "het gevaar",
+  "dutch": "het gevaar",
+  "english": "The danger",
+  "explanation": "Gevaar takes het. The plural is gevaren.",
+  "quote": "Het gevaar = the danger",
+  "adapted": true
+}),
+  item("recall", "Say it in Dutch", {
+  "id": "recall-mening",
+  "lessonId": "2026-12-21",
+  "topicIds": [
+    "conversation",
+    "preferences"
+  ],
+  "title": "What is your opinion?",
+  "prompt": "Say “What is your opinion?”",
+  "answer": "Wat is jouw mening?",
+  "dutch": "Wat is jouw mening?",
+  "english": "What is your opinion?",
+  "explanation": "De mening means an opinion. Wat is je mening? is also natural.",
+  "quote": "De mening = the opinion",
+  "adapted": true
+}),
+  item("contrast", "Say it and explain your choice", {
+  "id": "contrast-helemaal",
+  "lessonId": "2026-12-21",
+  "topicIds": [
+    "word-choice",
+    "conversation"
+  ],
+  "title": "Completely or not at all?",
+  "prompt": "Say “I understand it completely” and “I do not understand it at all”.",
+  "answer": "Ik begrijp het helemaal. Ik begrijp het helemaal niet.",
+  "dutch": "Ik begrijp het helemaal. Ik begrijp het helemaal niet.",
+  "english": "Completely or not at all?",
+  "explanation": "Helemaal means completely. Helemaal niet means not at all; the negation changes the meaning.",
+  "quote": "Helemaal = at all, totally",
+  "adapted": true
+}),
+  item("contrast", "Say it and explain your choice", {
+  "id": "contrast-eens-oneens",
+  "lessonId": "2026-12-21",
+  "topicIds": [
+    "conversation",
+    "preferences",
+    "prepositions"
+  ],
+  "title": "Agree or disagree?",
+  "prompt": "Say “I agree with you” and “I do not agree with you”.",
+  "answer": "Ik ben het met je eens. Ik ben het niet met je eens.",
+  "dutch": "Ik ben het met je eens. Ik ben het niet met je eens.",
+  "english": "Agree or disagree?",
+  "explanation": "Keep het in het met iemand eens zijn. Put niet before met je to disagree.",
+  "quote": "Ik ben het (niet) met je eens = I (don’t) agree with you",
+  "adapted": true
+}),
+  item("build", "Put the sentence together", {
+  "id": "build-prepare-exam",
+  "lessonId": "2026-12-21",
+  "topicIds": [
+    "separable-verbs",
+    "prepositions",
+    "past-tense"
+  ],
+  "title": "She has prepared well for her exam.",
+  "prompt": "She has prepared well for her exam.",
+  "answer": "Zij heeft zich goed voorbereid op haar examen.",
+  "dutch": "Zij heeft zich goed voorbereid op haar examen.",
+  "english": "She has prepared well for her exam.",
+  "explanation": "For preparing yourself for something, use zich voorbereiden op. The participle is voorbereid.",
+  "quote": "Zij heeft zich goed voorbereid ___ haar examen.",
+  "adapted": true,
+  "tokens": [
+    "Zij",
+    "heeft",
+    "zich",
+    "goed",
+    "voorbereid",
+    "op haar examen."
+  ],
+  "acceptedAnswers": [
+    "Zij heeft zich goed voorbereid op haar examen.",
+    "Zij heeft zich op haar examen goed voorbereid.",
+    "Zij heeft zich goed op haar examen voorbereid."
+  ]
+}),
+  item("recall", "Say it in Dutch", {
+  "id": "recall-rekening-houden",
+  "lessonId": "2026-12-21",
+  "topicIds": [
+    "plans",
+    "prepositions"
+  ],
+  "title": "We must take the weather into account.",
+  "prompt": "Say “We must take the weather into account”.",
+  "answer": "We moeten rekening houden met het weer.",
+  "dutch": "We moeten rekening houden met het weer.",
+  "english": "We must take the weather into account.",
+  "explanation": "Learn rekening houden met as a phrase. With moeten, houden stays in the infinitive.",
+  "quote": "Rekening houden met = to take into account",
+  "adapted": true
+}),
+  item("recall", "Say it in Dutch", {
+  "id": "recall-trots-op",
+  "lessonId": "2026-12-21",
+  "topicIds": [
+    "prepositions",
+    "conversation"
+  ],
+  "title": "My parents are proud of my results.",
+  "prompt": "Say “My parents are proud of my results”.",
+  "answer": "Mijn ouders zijn trots op mijn resultaten.",
+  "dutch": "Mijn ouders zijn trots op mijn resultaten.",
+  "english": "My parents are proud of my results.",
+  "explanation": "Trots combines with op when you say who or what you are proud of.",
+  "quote": "Mijn ouders zijn trots ___ mijn resultaten.",
+  "adapted": true
+}),
+  item("verb", "Change the time", {
+  "id": "verb-deelnemen-past-ik",
+  "lessonId": "2026-12-21",
+  "topicIds": [
+    "past-tense",
+    "separable-verbs",
+    "work",
+    "prepositions"
+  ],
+  "title": "I took part in the meeting yesterday.",
+  "prompt": "Ik neem vandaag deel aan de vergadering. Say this about yesterday.",
+  "answer": "Ik nam gisteren deel aan de vergadering.",
+  "dutch": "Ik nam gisteren deel aan de vergadering.",
+  "english": "I took part in the meeting yesterday.",
+  "explanation": "Deelnemen separates in a main clause: neem deel becomes nam deel. Use aan for the event.",
+  "quote": "Deelnemen = to participate",
+  "adapted": true,
+  "reference": [
+    {
+      "label": "Today",
+      "dutch": "Ik neem vandaag deel aan de vergadering."
+    },
+    {
+      "label": "Yesterday",
+      "dutch": "Ik nam gisteren deel aan de vergadering."
+    },
+    {
+      "label": "Completed",
+      "dutch": "Ik heb aan de vergadering deelgenomen."
+    }
+  ]
+}),
+  item("verb", "Change the time", {
+  "id": "verb-deelnemen-completed-ik",
+  "lessonId": "2026-12-21",
+  "topicIds": [
+    "past-tense",
+    "separable-verbs",
+    "work",
+    "prepositions"
+  ],
+  "title": "I have taken part in the meeting.",
+  "prompt": "Ik neem deel aan de vergadering. Say this as a completed action.",
+  "answer": "Ik heb aan de vergadering deelgenomen.",
+  "dutch": "Ik heb aan de vergadering deelgenomen.",
+  "english": "I have taken part in the meeting.",
+  "explanation": "Use hebben with deelgenomen. Nemen becomes genomen; keep deel attached in the participle.",
+  "quote": "Deelnemen = to participate",
+  "adapted": true,
+  "reference": [
+    {
+      "label": "Today",
+      "dutch": "Ik neem vandaag deel aan de vergadering."
+    },
+    {
+      "label": "Yesterday",
+      "dutch": "Ik nam gisteren deel aan de vergadering."
+    },
+    {
+      "label": "Completed",
+      "dutch": "Ik heb aan de vergadering deelgenomen."
+    }
+  ]
+}),
+  item("contrast", "Say it and explain your choice", {
+  "id": "contrast-afhankelijk",
+  "lessonId": "2026-12-21",
+  "topicIds": [
+    "word-choice",
+    "prepositions",
+    "daily-life"
+  ],
+  "title": "Dependent or independent?",
+  "prompt": "Say “The children depend on their parents” and “I am independent”.",
+  "answer": "De kinderen zijn afhankelijk van hun ouders. Ik ben onafhankelijk.",
+  "dutch": "De kinderen zijn afhankelijk van hun ouders. Ik ben onafhankelijk.",
+  "english": "Dependent or independent?",
+  "explanation": "Afhankelijk van means dependent on. Add on- for onafhankelijk, independent.",
+  "quote": "(on)Afhankelijk = (in)dependent",
+  "adapted": true
+}),
+  item("contrast", "Say it and explain your choice", {
+  "id": "contrast-als-of",
+  "lessonId": "2026-12-21",
+  "topicIds": [
+    "word-choice",
+    "word-order",
+    "conversation"
+  ],
+  "title": "If or whether?",
+  "prompt": "Say “I asked whether it was easy” and “If it is easy, I will do it”.",
+  "answer": "Ik vroeg of het makkelijk was. Als het makkelijk is, doe ik het.",
+  "dutch": "Ik vroeg of het makkelijk was. Als het makkelijk is, doe ik het.",
+  "english": "If or whether?",
+  "explanation": "Use of for an indirect yes/no question and als for a condition. Als can also mean when in other contexts.",
+  "quote": "Of het makkelijk was.",
+  "adapted": true
+}),
+  item("build", "Put the sentence together", {
+  "id": "build-paris-busier",
+  "lessonId": "2026-12-21",
+  "topicIds": [
+    "preferences",
+    "word-order"
+  ],
+  "title": "Paris is busier than Amsterdam.",
+  "prompt": "Paris is busier than Amsterdam.",
+  "answer": "Parijs is drukker dan Amsterdam.",
+  "dutch": "Parijs is drukker dan Amsterdam.",
+  "english": "Paris is busier than Amsterdam.",
+  "explanation": "Druk becomes drukker; double the k to keep the short vowel. Use dan for than.",
+  "quote": "Parijs is drukker dan Amsterdam.",
+  "adapted": true,
+  "tokens": [
+    "Parijs",
+    "is",
+    "drukker",
+    "dan Amsterdam."
+  ],
+  "acceptedAnswers": [
+    "Parijs is drukker dan Amsterdam."
+  ]
+}),
+  item("contrast", "Say it and explain your choice", {
+  "id": "contrast-superlative-articles",
+  "lessonId": "2026-12-21",
+  "topicIds": [
+    "preferences",
+    "pronouns-articles",
+    "word-choice"
+  ],
+  "title": "The most beautiful city; the most interesting subject",
+  "prompt": "Complete both: Amsterdam is ___ stad van Nederland. Wiskunde is ___ vak.",
+  "answer": "Amsterdam is de mooiste stad van Nederland. Wiskunde is het interessantste vak.",
+  "dutch": "Amsterdam is de mooiste stad van Nederland. Wiskunde is het interessantste vak.",
+  "english": "The most beautiful city; the most interesting subject",
+  "explanation": "Use de mooiste with de stad and het interessantste with het vak. Both superlatives take -ste.",
+  "quote": "Wiskunde is het interessantste vak.",
+  "adapted": true
+}),
+  item("contrast", "Say it and explain your choice", {
+  "id": "contrast-vaak-vak",
+  "lessonId": "2026-12-21",
+  "topicIds": [
+    "word-choice",
+    "daily-life"
+  ],
+  "title": "Often or a subject?",
+  "prompt": "Say “I often study Dutch” and “Mathematics is an interesting subject”.",
+  "answer": "Ik leer vaak Nederlands. Wiskunde is een interessant vak.",
+  "dutch": "Ik leer vaak Nederlands. Wiskunde is een interessant vak.",
+  "english": "Often or a subject?",
+  "explanation": "Vaak means often, with a long aa. Het vak means a subject, with a short a. An indefinite singular het-word keeps interessant without -e.",
+  "quote": "Vak = subject",
+  "adapted": true
+}),
+  item("build", "Put the sentence together", {
+  "id": "build-hoe-beter",
+  "lessonId": "2026-12-21",
+  "topicIds": [
+    "word-order",
+    "conversation"
+  ],
+  "title": "The better you speak Dutch, the harder it gets.",
+  "prompt": "The better you speak Dutch, the harder it gets.",
+  "answer": "Hoe beter je Nederlands spreekt, hoe moeilijker het wordt.",
+  "dutch": "Hoe beter je Nederlands spreekt, hoe moeilijker het wordt.",
+  "english": "The better you speak Dutch, the harder it gets.",
+  "explanation": "Hoe + comparative … hoe + comparative links two changes. In both clauses the finite verb comes at the end.",
+  "quote": "Hoe beter je Nederlands spreekt, hoe moeilijker het wordt.",
+  "adapted": true,
+  "tokens": [
+    "Hoe beter",
+    "je Nederlands",
+    "spreekt,",
+    "hoe moeilijker",
+    "het",
+    "wordt."
+  ],
+  "acceptedAnswers": [
+    "Hoe beter je Nederlands spreekt, hoe moeilijker het wordt."
+  ]
+}),
+  item("recall", "Say it in Dutch", {
+  "id": "recall-waarschuwen",
+  "lessonId": "2026-12-21",
+  "topicIds": [
+    "prepositions",
+    "past-tense"
+  ],
+  "title": "The teacher has warned us about the dangers of social media.",
+  "prompt": "Say “The teacher has warned us about the dangers of social media”.",
+  "answer": "De docent heeft ons gewaarschuwd voor de gevaren van sociale media.",
+  "dutch": "De docent heeft ons gewaarschuwd voor de gevaren van sociale media.",
+  "english": "The teacher has warned us about the dangers of social media.",
+  "explanation": "Use iemand waarschuwen voor iets. Waarschuwen is regular: waarschuwde, heeft gewaarschuwd.",
+  "quote": "De docent heeft ons gewaarschuwd ___ de gevaren van sociale media.",
+  "adapted": true
+}),
+  item("recall", "Say it in Dutch", {
+  "id": "recall-geinteresseerd",
+  "lessonId": "2026-12-21",
+  "topicIds": [
+    "prepositions",
+    "preferences"
+  ],
+  "title": "My brother is interested in history and politics.",
+  "prompt": "Say “My brother is interested in history and politics”.",
+  "answer": "Mijn broer is geïnteresseerd in geschiedenis en politiek.",
+  "dutch": "Mijn broer is geïnteresseerd in geschiedenis en politiek.",
+  "english": "My brother is interested in history and politics.",
+  "explanation": "Use geïnteresseerd in for interested in. Keep the trema in geïnteresseerd.",
+  "quote": "Mijn broer is geïnteresseerd ___ geschiedenis en politiek.",
+  "adapted": true
+}),
+  item("recall", "Say it in Dutch", {
+  "id": "recall-moeite-met",
+  "lessonId": "2026-12-21",
+  "topicIds": [
+    "prepositions",
+    "daily-life"
+  ],
+  "title": "He has a lot of difficulty learning Dutch.",
+  "prompt": "Say “He has a lot of difficulty learning Dutch”.",
+  "answer": "Hij heeft veel moeite met het leren van Nederlands.",
+  "dutch": "Hij heeft veel moeite met het leren van Nederlands.",
+  "english": "He has a lot of difficulty learning Dutch.",
+  "explanation": "Moeite hebben met means to have difficulty with. Het leren names the activity of learning.",
+  "quote": "Hij heeft veel moeite ___ het leren van Nederlands.",
+  "adapted": true
+}),
+  item("recall", "Say it in English", {
+  "id": "recall-vergist-adres",
+  "lessonId": "2026-12-21",
+  "topicIds": [
+    "prepositions",
+    "past-tense"
+  ],
+  "title": "Hij heeft zich vergist in het adres.",
+  "prompt": "What does this mean in English?",
+  "answer": "He got the address wrong.",
+  "dutch": "Hij heeft zich vergist in het adres.",
+  "english": "He got the address wrong.",
+  "explanation": "Zich vergissen in means to be mistaken about something. The completed form uses hebben and retains zich.",
+  "quote": "Hij heeft zich vergist ___ het adres.",
+  "adapted": true,
+  "promptLanguage": "nl",
+  "answerLanguage": "en",
+  "label": "Say it in English"
+}),
+  item("recall", "Say it in Dutch", {
+  "id": "recall-concentreren-op",
+  "lessonId": "2026-12-21",
+  "topicIds": [
+    "prepositions",
+    "work"
+  ],
+  "title": "I cannot concentrate on my work.",
+  "prompt": "Say “I cannot concentrate on my work”.",
+  "answer": "Ik kan me niet concentreren op mijn werk.",
+  "dutch": "Ik kan me niet concentreren op mijn werk.",
+  "english": "I cannot concentrate on my work.",
+  "explanation": "Use zich concentreren op. With ik, the reflexive pronoun is me or mij.",
+  "quote": "Ik kan me niet concentreren ___ mijn werk.",
+  "adapted": true
+}),
+  item("recall", "Say it in Dutch", {
+  "id": "recall-werken-aan",
+  "lessonId": "2026-12-21",
+  "topicIds": [
+    "prepositions",
+    "past-tense"
+  ],
+  "title": "I worked on my homework for three hours yesterday.",
+  "prompt": "Say “I worked on my homework for three hours yesterday”.",
+  "answer": "Ik heb gisteren drie uur aan mijn huiswerk gewerkt.",
+  "dutch": "Ik heb gisteren drie uur aan mijn huiswerk gewerkt.",
+  "english": "I worked on my homework for three hours yesterday.",
+  "explanation": "Use werken aan when naming what you are working on. Dutch can express this duration as drie uur without a separate word for for.",
+  "quote": "Ik heb gisteren drie uur ___ mijn huiswerk gewerkt.",
+  "adapted": true
+}),
+  item("recall", "Say it in Dutch", {
+  "id": "recall-spreken-over",
+  "lessonId": "2026-12-21",
+  "topicIds": [
+    "prepositions",
+    "past-tense",
+    "plans"
+  ],
+  "title": "We talked about our future plans yesterday.",
+  "prompt": "Say “We talked about our future plans yesterday”.",
+  "answer": "We hebben gisteren over onze toekomstplannen gesproken.",
+  "dutch": "We hebben gisteren over onze toekomstplannen gesproken.",
+  "english": "We talked about our future plans yesterday.",
+  "explanation": "Use spreken over for speaking about a topic. The participle of spreken is gesproken.",
+  "quote": "We hebben gisteren gesproken ___ onze toekomstplannen.",
+  "adapted": true
+}),
+  item("recall", "Say it in Dutch", {
+  "id": "recall-bang-voor",
+  "lessonId": "2026-12-21",
+  "topicIds": [
+    "prepositions",
+    "daily-life"
+  ],
+  "title": "I am afraid of dogs.",
+  "prompt": "Say “I am afraid of dogs”.",
+  "answer": "Ik ben bang voor honden.",
+  "dutch": "Ik ben bang voor honden.",
+  "english": "I am afraid of dogs.",
+  "explanation": "Use bang voor for afraid of. Bang describes a feeling, so combine it with zijn.",
+  "quote": "Ik ben bang ___ honden.",
+  "adapted": true
+}),
   contrast({
     id: 'contrast-boodschap-boodschappen', lessonId: 'notes-2026-12-15', topicIds: ['word-choice', 'shopping', 'conversation'],
     title: 'A message or groceries?',
