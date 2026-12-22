@@ -21,6 +21,7 @@ export const topics: PracticeTopic[] = [
 
 // Higher sortOrder means more recent material.
 export const lessons: PracticeLesson[] = [
+  { id: '2026-12-22', title: 'Signing up and adjusting plans', date: '2026-12-22', sortOrder: 2500, description: 'Sign up for a course and practise everyday phrases from the lesson.' },
   { id: '2026-12-21', title: 'Opinions, comparisons and prepositions', date: '2026-12-21', sortOrder: 2400, description: 'Agree, compare and use verbs with their prepositions.' },
   { id: 'notes-2026-12-15', title: 'Messages, groceries and news', date: null, sortOrder: 2300, description: 'Undated additions imported on 15 December 2026.' },
   { id: '2026-12-14', title: 'Plans, proposals and the past', date: '2026-12-14', sortOrder: 2200, description: 'Talk about an engagement, distinguish useful expressions and describe past actions.' },
@@ -156,6 +157,7 @@ export const lessons: PracticeLesson[] = [
 ];
 
 const sourceLabels: Record<string, string> = {
+  '2026-12-22': '22 December · teacher’s notes',
   '2026-12-21': '21 December · teacher’s notes',
   'notes-2026-12-15': 'Undated notes · imported 15 December 2026',
   '2026-12-14': '14 December · teacher’s notes',
@@ -332,6 +334,71 @@ function verbPair(content: {
 }
 
 const importedPracticeItems: PracticeItem[] = [
+  sentence({
+    id: 'build-aanmelden-cursus', lessonId: '2026-12-22',
+    topicIds: ['separable-verbs', 'prepositions', 'word-order'],
+    title: 'Sign up for a course',
+    prompt: 'I want to sign up for the course. Use aanmelden.',
+    dutch: 'Ik wil me aanmelden voor de cursus.',
+    english: 'I want to sign up for the course.',
+    explanation: 'Use zich aanmelden voor. With ik, use me, and keep aanmelden together after wil.',
+    quote: 'Zich aanmelden = to register', adapted: true,
+    tokens: ['Ik', 'wil', 'me', 'aanmelden', 'voor de cursus'],
+    acceptedAnswers: ['Ik wil me aanmelden voor de cursus.', 'Ik wil me voor de cursus aanmelden.'],
+  }),
+  contrast({
+    id: 'contrast-vergissen-me-zich', lessonId: '2026-12-22',
+    topicIds: ['pronouns-articles', 'past-tense'],
+    title: 'I got the date wrong',
+    prompt: 'I got the date wrong. Choose the pronoun: “Ik heb ___ in de datum vergist.”',
+    choice: { options: ['zich', 'me'], correct: 'me' },
+    answer: 'Ik heb me in de datum vergist.',
+    dutch: 'Ik heb me in de datum vergist.', english: 'I got the date wrong.',
+    explanation: 'Use me with ik and zich with hij or zij. Vergist is the past participle.',
+    quote: 'Zich vergissen = to be mistaken', adapted: true,
+  }),
+  ...verbPair({
+    verb: 'aanpassen', person: 'ik', lessonId: '2026-12-22',
+    topicIds: ['plans', 'past-tense', 'separable-verbs'],
+    models: ['Ik pas vandaag mijn plannen aan.', 'Ik paste gisteren mijn plannen aan.', 'Ik heb mijn plannen aangepast.'],
+    translations: ['I adjusted my plans yesterday.', 'I have adjusted my plans.'],
+    explanations: [
+      'Aanpassen separates in the simple past: ik paste mijn plannen aan.',
+      'Use hebben with aangepast. To say you adapt to something, use zich aanpassen aan.',
+    ],
+    quote: 'Aanpassen = to adjust / to adapt',
+  }),
+  recall({
+    id: 'recall-in-de-toekomst', lessonId: '2026-12-22', topicIds: ['plans', 'prepositions'],
+    title: 'In the future', prompt: 'Say this in Dutch.',
+    answer: 'in de toekomst', dutch: 'in de toekomst', english: 'in the future',
+    explanation: 'The noun takes de: de toekomst. Use in de toekomst for an unspecified time in the future.',
+    quote: 'De toekomst = the future', adapted: true,
+  }),
+  item('recall', 'Say it in English', {
+    id: 'recall-jaarafrekening', lessonId: '2026-12-22', topicIds: ['shopping', 'daily-life'],
+    title: 'De jaarafrekening', prompt: 'What does this mean on an energy statement?',
+    answer: 'The annual energy statement', dutch: 'de jaarafrekening', english: 'The annual energy statement',
+    explanation: 'The statement compares the yearly energy costs with the payments already made.',
+    label: 'Say it in English', promptLanguage: 'nl', answerLanguage: 'en',
+    quote: 'Jaarafrekening', adapted: true,
+  }),
+  item('recall', 'Say it in English', {
+    id: 'recall-zorgwekkend', lessonId: '2026-12-22', topicIds: ['conversation', 'preferences'],
+    title: 'Dat is zorgwekkend.', prompt: 'What does this mean in English?',
+    answer: 'That is worrying.', dutch: 'Dat is zorgwekkend.', english: 'That is worrying.',
+    explanation: 'Zorgwekkend describes something that gives you reason to worry.',
+    label: 'Say it in English', promptLanguage: 'nl', answerLanguage: 'en',
+    quote: 'Zorgwekkend = concerning', adapted: true,
+  }),
+  sentence({
+    id: 'build-hardly-any-flames', lessonId: '2026-12-22', topicIds: ['conversation', 'word-order'],
+    title: 'You can hardly see any flames.',
+    dutch: 'Je ziet bijna geen vlammen.', english: 'You can hardly see any flames.',
+    explanation: 'Bijna geen means hardly any or almost no. The singular of vlammen is de vlam.',
+    quote: 'Je ziet bijna geen vlammen.',
+    tokens: ['Je', 'ziet', 'bijna', 'geen', 'vlammen.'],
+  }),
   item("recall", "Say it in Dutch", {
   "id": "recall-inderdaad",
   "lessonId": "2026-12-21",
